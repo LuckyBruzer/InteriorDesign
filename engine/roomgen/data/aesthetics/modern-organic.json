@@ -1,0 +1,116 @@
+{
+  "id": "modern-organic",
+  "name": "Modern Organic",
+  "tagline": "Warm minimal, soft curves, natural texture.",
+  "description": "Warm minimalism with organic curves: creamy neutrals, mushroom and clay tones, boucle and oak, sculptural ceramics and lots of breathing room.",
+  "palette": [
+    {
+      "name": "Cream",
+      "hex": "#F3EEE6",
+      "role": "base"
+    },
+    {
+      "name": "Mushroom",
+      "hex": "#BFB2A3",
+      "role": "secondary"
+    },
+    {
+      "name": "Clay",
+      "hex": "#B98A6E",
+      "role": "accent"
+    },
+    {
+      "name": "Olive",
+      "hex": "#8A8A6A",
+      "role": "accent"
+    },
+    {
+      "name": "Walnut",
+      "hex": "#6B4F3A",
+      "role": "wood"
+    },
+    {
+      "name": "Matte Black",
+      "hex": "#2B2A28",
+      "role": "metal"
+    }
+  ],
+  "materials": [
+    "boucle",
+    "white oak",
+    "travertine-look ceramic",
+    "paper",
+    "wool",
+    "plaster texture"
+  ],
+  "textiles": [
+    "boucle",
+    "heavyweight linen",
+    "wool blend",
+    "brushed cotton"
+  ],
+  "patterns": [
+    "solid textures",
+    "organic blobs",
+    "subtle tonal stripe"
+  ],
+  "bedding_options": [
+    "cream brushed-cotton duvet with mushroom linen sheets and clay lumbar pillow",
+    "oatmeal textured jacquard coverlet with olive accent throw",
+    "tonal stone-colored quilt layered with a boucle euro sham"
+  ],
+  "headboard_options": [
+    "curved arch boucle headboard panel",
+    "channel-tufted cream upholstered panel",
+    "oversized round paper lantern behind the bed acting as a headboard focal point"
+  ],
+  "focal_wall_options": [
+    "peel-and-stick limewash-effect wallpaper in warm greige",
+    "removable plaster-texture wallpaper",
+    "oversized arch painted in clay with removable paint"
+  ],
+  "rug_options": [
+    "cream high-low wool-look rug",
+    "organic-shaped irregular rug in oat",
+    "mushroom flatweave with subtle grid"
+  ],
+  "lighting_options": [
+    "paper lantern floor lamp",
+    "mushroom-shaped glass table lamp",
+    "plug-in sculptural plaster wall sconce"
+  ],
+  "art_options": [
+    "minimal line drawing prints",
+    "large abstract shape print in clay and olive",
+    "framed textile swatch art"
+  ],
+  "accent_decor": [
+    "sculptural ceramic vase with olive branch",
+    "stack of art books",
+    "travertine-look tray",
+    "boucle pouf"
+  ],
+  "photography": "bright editorial interior photography, soft diffused natural daylight from the window, realistic materials and textures, styled but lived-in, shot for a design magazine",
+  "avoid": [
+    "people",
+    "text",
+    "watermark",
+    "logo",
+    "distorted furniture",
+    "extra beds",
+    "cluttered mess",
+    "fisheye distortion",
+    "cartoon",
+    "CGI look",
+    "oversaturated",
+    "bright primary colors",
+    "glossy plastic"
+  ],
+  "shopping_keywords": [
+    "boucle",
+    "organic modern",
+    "neutral",
+    "oak",
+    "cream"
+  ]
+}

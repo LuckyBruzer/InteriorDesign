@@ -1,0 +1,115 @@
+{
+  "id": "boho-earth",
+  "name": "Boho Earth",
+  "tagline": "Warm, layered, sun-faded.",
+  "description": "Sun-washed bohemian warmth: terracotta, rust, ochre and cream, macrame and woven textures, plants everywhere and layered rugs.",
+  "palette": [
+    {
+      "name": "Cream",
+      "hex": "#F4EDE1",
+      "role": "base"
+    },
+    {
+      "name": "Terracotta",
+      "hex": "#C26B4A",
+      "role": "accent"
+    },
+    {
+      "name": "Rust",
+      "hex": "#9A4A2C",
+      "role": "accent"
+    },
+    {
+      "name": "Ochre",
+      "hex": "#D2A24C",
+      "role": "secondary"
+    },
+    {
+      "name": "Sage",
+      "hex": "#A3AE8E",
+      "role": "accent"
+    },
+    {
+      "name": "Teak",
+      "hex": "#8A5A3B",
+      "role": "wood"
+    }
+  ],
+  "materials": [
+    "macrame",
+    "rattan",
+    "terracotta",
+    "jute",
+    "mango wood"
+  ],
+  "textiles": [
+    "tufted cotton",
+    "mudcloth",
+    "fringed throws",
+    "kantha"
+  ],
+  "patterns": [
+    "mudcloth",
+    "kilim",
+    "tufted geometric"
+  ],
+  "bedding_options": [
+    "cream tufted geometric duvet with rust sheets and fringed throw",
+    "terracotta kantha quilt with mudcloth pillows",
+    "ochre and cream striped comforter with macrame lumbar"
+  ],
+  "headboard_options": [
+    "large macrame wall hanging as headboard",
+    "rattan peacock-style headboard panel",
+    "arched terracotta painted-tape headboard"
+  ],
+  "focal_wall_options": [
+    "peel-and-stick terracotta arch mural",
+    "removable boho geometric wallpaper",
+    "woven basket wall cluster"
+  ],
+  "rug_options": [
+    "layered jute and vintage kilim-style rugs",
+    "cream tufted moroccan-style rug",
+    "rust and cream diamond flatweave"
+  ],
+  "lighting_options": [
+    "rattan table lamp with scalloped edge",
+    "warm string lights draped across the wall",
+    "woven seagrass pendant swag"
+  ],
+  "art_options": [
+    "abstract sun and arch prints",
+    "desert landscape photography",
+    "gallery wall of woven baskets and prints"
+  ],
+  "accent_decor": [
+    "trailing pothos plants",
+    "terracotta pots",
+    "floor cushions",
+    "dried palm leaves"
+  ],
+  "photography": "bright editorial interior photography, warm golden-hour sunlight from the window, realistic materials and textures, styled but lived-in, shot for a design magazine",
+  "avoid": [
+    "people",
+    "text",
+    "watermark",
+    "logo",
+    "distorted furniture",
+    "extra beds",
+    "cluttered mess",
+    "fisheye distortion",
+    "cartoon",
+    "CGI look",
+    "oversaturated",
+    "cold blue tones",
+    "chrome"
+  ],
+  "shopping_keywords": [
+    "boho",
+    "terracotta",
+    "macrame",
+    "rattan",
+    "tufted"
+  ]
+}

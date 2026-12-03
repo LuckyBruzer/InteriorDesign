@@ -1,0 +1,116 @@
+{
+  "id": "preppy-palm",
+  "name": "Preppy Palm",
+  "tagline": "Bright, happy, monogram-ready.",
+  "description": "Cheerful preppy brights: crisp white with pink, kelly green and lilac, palm and floral prints, scalloped details and bamboo.",
+  "palette": [
+    {
+      "name": "Crisp White",
+      "hex": "#FFFFFF",
+      "role": "base"
+    },
+    {
+      "name": "Flamingo",
+      "hex": "#F49AC1",
+      "role": "accent"
+    },
+    {
+      "name": "Kelly Green",
+      "hex": "#3FA36B",
+      "role": "accent"
+    },
+    {
+      "name": "Lilac",
+      "hex": "#C9B6E4",
+      "role": "secondary"
+    },
+    {
+      "name": "Bamboo",
+      "hex": "#CBA971",
+      "role": "wood"
+    },
+    {
+      "name": "Gold",
+      "hex": "#D4AF37",
+      "role": "metal"
+    }
+  ],
+  "materials": [
+    "bamboo",
+    "lacquer",
+    "rattan",
+    "cotton"
+  ],
+  "textiles": [
+    "percale",
+    "quilted cotton",
+    "terry",
+    "needlepoint"
+  ],
+  "patterns": [
+    "palm leaf print",
+    "scallops",
+    "chinoiserie",
+    "cabana stripe",
+    "monogram"
+  ],
+  "bedding_options": [
+    "pink and green palm-print quilt with white scalloped sheets",
+    "lilac scallop-edge duvet with monogrammed shams",
+    "green cabana-stripe comforter with pink needlepoint pillow"
+  ],
+  "headboard_options": [
+    "scalloped upholstered headboard in pink",
+    "bamboo-trim fabric headboard panel",
+    "painted-tape scalloped headboard silhouette"
+  ],
+  "focal_wall_options": [
+    "peel-and-stick palm leaf wallpaper",
+    "removable pink and white cabana stripe wallpaper",
+    "peel-and-stick chinoiserie panel"
+  ],
+  "rug_options": [
+    "pink and green trellis rug",
+    "white rug with scalloped green border",
+    "washable bright stripe rug"
+  ],
+  "lighting_options": [
+    "ginger jar table lamp with pleated shade",
+    "bamboo pendant swag lamp",
+    "scalloped pink desk lamp"
+  ],
+  "art_options": [
+    "bright watercolor tennis and beach prints",
+    "framed monogram art",
+    "gallery wall of colorful botanical prints"
+  ],
+  "accent_decor": [
+    "monogrammed pillow",
+    "ginger jars",
+    "tennis racket decor",
+    "fresh hydrangeas"
+  ],
+  "photography": "bright editorial interior photography, soft diffused natural daylight from the window, realistic materials and textures, styled but lived-in, shot for a design magazine",
+  "avoid": [
+    "people",
+    "text",
+    "watermark",
+    "logo",
+    "distorted furniture",
+    "extra beds",
+    "cluttered mess",
+    "fisheye distortion",
+    "cartoon",
+    "CGI look",
+    "oversaturated",
+    "dark moody",
+    "grunge"
+  ],
+  "shopping_keywords": [
+    "preppy",
+    "palm",
+    "scalloped",
+    "pink green",
+    "monogram"
+  ]
+}

@@ -1,0 +1,829 @@
+[
+  {
+    "id": "duvet",
+    "zone": "Bed",
+    "name": "Duvet / comforter",
+    "per": "occupant",
+    "base_query": "twin xl bedding",
+    "price": {
+      "save": [
+        25,
+        45
+      ],
+      "mid": [
+        60,
+        110
+      ],
+      "splurge": [
+        150,
+        260
+      ]
+    },
+    "size_rule": "twin_xl_duvet"
+  },
+  {
+    "id": "duvet-insert",
+    "zone": "Bed",
+    "name": "Down-alternative insert",
+    "per": "occupant",
+    "base_query": "twin xl down alternative comforter insert",
+    "price": {
+      "save": [
+        25,
+        40
+      ],
+      "mid": [
+        50,
+        90
+      ],
+      "splurge": [
+        120,
+        200
+      ]
+    },
+    "size_rule": "twin_xl_duvet"
+  },
+  {
+    "id": "sheets",
+    "zone": "Bed",
+    "name": "Sheet set",
+    "per": "occupant",
+    "base_query": "twin xl sheet set",
+    "price": {
+      "save": [
+        20,
+        35
+      ],
+      "mid": [
+        45,
+        90
+      ],
+      "splurge": [
+        110,
+        180
+      ]
+    },
+    "size_rule": "twin_xl_sheets"
+  },
+  {
+    "id": "topper",
+    "zone": "Bed",
+    "name": "Mattress topper",
+    "per": "occupant",
+    "base_query": "twin xl memory foam mattress topper 3 inch",
+    "price": {
+      "save": [
+        40,
+        60
+      ],
+      "mid": [
+        70,
+        120
+      ],
+      "splurge": [
+        150,
+        250
+      ]
+    },
+    "size_rule": "twin_xl_topper"
+  },
+  {
+    "id": "mattress-protector",
+    "zone": "Bed",
+    "name": "Waterproof mattress protector",
+    "per": "occupant",
+    "base_query": "twin xl waterproof mattress encasement",
+    "price": {
+      "save": [
+        15,
+        25
+      ],
+      "mid": [
+        30,
+        50
+      ],
+      "splurge": [
+        60,
+        90
+      ]
+    },
+    "size_rule": "twin_xl_topper"
+  },
+  {
+    "id": "pillows",
+    "zone": "Bed",
+    "name": "Sleeping pillows",
+    "per": "occupant",
+    "base_query": "standard bed pillows set of 2",
+    "price": {
+      "save": [
+        20,
+        35
+      ],
+      "mid": [
+        45,
+        80
+      ],
+      "splurge": [
+        100,
+        180
+      ]
+    },
+    "qty": 1
+  },
+  {
+    "id": "euro-shams",
+    "zone": "Bed",
+    "name": "Euro shams + inserts",
+    "per": "occupant",
+    "base_query": "euro sham 26x26",
+    "price": {
+      "save": [
+        20,
+        35
+      ],
+      "mid": [
+        40,
+        70
+      ],
+      "splurge": [
+        90,
+        160
+      ]
+    },
+    "qty": 2,
+    "required": false
+  },
+  {
+    "id": "accent-pillows",
+    "zone": "Bed",
+    "name": "Accent pillows",
+    "per": "occupant",
+    "base_query": "decorative throw pillow cover",
+    "price": {
+      "save": [
+        15,
+        30
+      ],
+      "mid": [
+        35,
+        70
+      ],
+      "splurge": [
+        80,
+        150
+      ]
+    },
+    "qty": 2
+  },
+  {
+    "id": "throw",
+    "zone": "Bed",
+    "name": "Throw blanket",
+    "per": "occupant",
+    "base_query": "throw blanket 50x60",
+    "price": {
+      "save": [
+        20,
+        35
+      ],
+      "mid": [
+        40,
+        80
+      ],
+      "splurge": [
+        100,
+        200
+      ]
+    }
+  },
+  {
+    "id": "bed-skirt",
+    "zone": "Bed",
+    "name": "Extended-drop bed skirt",
+    "per": "occupant",
+    "base_query": "twin xl bed skirt",
+    "price": {
+      "save": [
+        15,
+        25
+      ],
+      "mid": [
+        30,
+        50
+      ],
+      "splurge": [
+        60,
+        100
+      ]
+    },
+    "size_rule": "bed_skirt",
+    "when": "raised_not_lofted"
+  },
+  {
+    "id": "headboard",
+    "zone": "Bed",
+    "name": "No-damage headboard",
+    "per": "occupant",
+    "base_query": "dorm headboard",
+    "price": {
+      "save": [
+        30,
+        60
+      ],
+      "mid": [
+        70,
+        140
+      ],
+      "splurge": [
+        160,
+        300
+      ]
+    },
+    "size_rule": "headboard",
+    "dorm_rules": [
+      "No nails/screws: use removable adhesive strips or hooks"
+    ],
+    "when": "not_top_bunk"
+  },
+  {
+    "id": "bed-caddy",
+    "zone": "Bed",
+    "name": "Bedside caddy / clip shelf",
+    "per": "occupant",
+    "base_query": "bedside shelf clip on",
+    "price": {
+      "save": [
+        12,
+        20
+      ],
+      "mid": [
+        20,
+        35
+      ],
+      "splurge": [
+        40,
+        70
+      ]
+    },
+    "when": "lofted"
+  },
+  {
+    "id": "loft-light",
+    "zone": "Light",
+    "name": "Clip-on reading light",
+    "per": "occupant",
+    "base_query": "clip on reading light rechargeable",
+    "price": {
+      "save": [
+        12,
+        20
+      ],
+      "mid": [
+        20,
+        35
+      ],
+      "splurge": [
+        40,
+        80
+      ]
+    },
+    "dorm_rules": [
+      "UL-listed; no halogen bulbs"
+    ],
+    "when": "lofted"
+  },
+  {
+    "id": "desk-lamp",
+    "zone": "Light",
+    "name": "Desk lamp",
+    "per": "occupant",
+    "base_query": "desk lamp",
+    "price": {
+      "save": [
+        20,
+        35
+      ],
+      "mid": [
+        40,
+        80
+      ],
+      "splurge": [
+        100,
+        180
+      ]
+    },
+    "dorm_rules": [
+      "UL-listed; no halogen bulbs"
+    ]
+  },
+  {
+    "id": "statement-light",
+    "zone": "Light",
+    "name": "Statement lighting",
+    "per": "room",
+    "base_query": "plug in lamp",
+    "price": {
+      "save": [
+        25,
+        45
+      ],
+      "mid": [
+        50,
+        100
+      ],
+      "splurge": [
+        120,
+        250
+      ]
+    },
+    "size_rule": "statement_light",
+    "dorm_rules": [
+      "UL-listed; no halogen bulbs",
+      "Plug-in only; no hardwiring"
+    ]
+  },
+  {
+    "id": "bulbs",
+    "zone": "Light",
+    "name": "Warm LED bulbs 2700K",
+    "per": "room",
+    "base_query": "2700K warm white LED bulbs",
+    "price": {
+      "save": [
+        8,
+        12
+      ],
+      "mid": [
+        12,
+        20
+      ],
+      "splurge": [
+        20,
+        35
+      ]
+    },
+    "dorm_rules": [
+      "UL-listed; no halogen bulbs"
+    ]
+  },
+  {
+    "id": "rug",
+    "zone": "Floor",
+    "name": "Area rug",
+    "per": "room",
+    "base_query": "area rug",
+    "price": {
+      "save": [
+        35,
+        70
+      ],
+      "mid": [
+        90,
+        180
+      ],
+      "splurge": [
+        220,
+        450
+      ]
+    },
+    "size_rule": "rug"
+  },
+  {
+    "id": "rug-pad",
+    "zone": "Floor",
+    "name": "Non-slip rug pad",
+    "per": "room",
+    "base_query": "non slip rug pad",
+    "price": {
+      "save": [
+        12,
+        20
+      ],
+      "mid": [
+        20,
+        35
+      ],
+      "splurge": [
+        40,
+        70
+      ]
+    },
+    "size_rule": "rug"
+  },
+  {
+    "id": "curtains",
+    "zone": "Window",
+    "name": "Curtain panels",
+    "per": "room",
+    "base_query": "curtain panels",
+    "price": {
+      "save": [
+        25,
+        45
+      ],
+      "mid": [
+        50,
+        100
+      ],
+      "splurge": [
+        120,
+        240
+      ]
+    },
+    "size_rule": "curtains",
+    "dorm_rules": [
+      "Fabric must be flame-retardant (NFPA 701) if hung on walls/windows - many schools require it"
+    ]
+  },
+  {
+    "id": "curtain-rod",
+    "zone": "Window",
+    "name": "Tension or no-drill curtain rod",
+    "per": "room",
+    "base_query": "no drill curtain rod",
+    "price": {
+      "save": [
+        15,
+        25
+      ],
+      "mid": [
+        25,
+        40
+      ],
+      "splurge": [
+        45,
+        80
+      ]
+    },
+    "size_rule": "curtain_rod",
+    "dorm_rules": [
+      "No nails/screws: use removable adhesive strips or hooks"
+    ]
+  },
+  {
+    "id": "focal-wall",
+    "zone": "Walls",
+    "name": "Removable wallpaper / wall treatment",
+    "per": "occupant",
+    "base_query": "peel and stick wallpaper",
+    "price": {
+      "save": [
+        25,
+        45
+      ],
+      "mid": [
+        50,
+        90
+      ],
+      "splurge": [
+        100,
+        180
+      ]
+    },
+    "size_rule": "focal_wall",
+    "dorm_rules": [
+      "No nails/screws: use removable adhesive strips or hooks",
+      "Test a small patch first; painted cinderblock can lift paint"
+    ]
+  },
+  {
+    "id": "art",
+    "zone": "Walls",
+    "name": "Art prints + frames",
+    "per": "occupant",
+    "base_query": "framed wall art set",
+    "price": {
+      "save": [
+        25,
+        50
+      ],
+      "mid": [
+        60,
+        120
+      ],
+      "splurge": [
+        150,
+        350
+      ]
+    },
+    "size_rule": "art_above_bed",
+    "dorm_rules": [
+      "No nails/screws: use removable adhesive strips or hooks"
+    ]
+  },
+  {
+    "id": "mirror",
+    "zone": "Walls",
+    "name": "Full-length mirror",
+    "per": "room",
+    "base_query": "over the door full length mirror",
+    "price": {
+      "save": [
+        25,
+        40
+      ],
+      "mid": [
+        50,
+        90
+      ],
+      "splurge": [
+        110,
+        220
+      ]
+    },
+    "size_rule": "mirror",
+    "dorm_rules": [
+      "No nails/screws: use removable adhesive strips or hooks"
+    ]
+  },
+  {
+    "id": "hooks",
+    "zone": "Walls",
+    "name": "Removable hooks & strips",
+    "per": "room",
+    "base_query": "command strips picture hanging variety pack",
+    "price": {
+      "save": [
+        10,
+        15
+      ],
+      "mid": [
+        15,
+        25
+      ],
+      "splurge": [
+        25,
+        40
+      ]
+    },
+    "dorm_rules": [
+      "No nails/screws: use removable adhesive strips or hooks"
+    ]
+  },
+  {
+    "id": "under-bed-bins",
+    "zone": "Storage",
+    "name": "Under-bed storage bins",
+    "per": "occupant",
+    "base_query": "under bed storage bins",
+    "price": {
+      "save": [
+        20,
+        35
+      ],
+      "mid": [
+        35,
+        60
+      ],
+      "splurge": [
+        70,
+        120
+      ]
+    },
+    "size_rule": "under_bed",
+    "when": "under_bed_storage",
+    "qty": 2
+  },
+  {
+    "id": "desk-organizer",
+    "zone": "Desk",
+    "name": "Desk organizer set",
+    "per": "occupant",
+    "base_query": "desk organizer set",
+    "price": {
+      "save": [
+        12,
+        20
+      ],
+      "mid": [
+        25,
+        45
+      ],
+      "splurge": [
+        50,
+        90
+      ]
+    }
+  },
+  {
+    "id": "desk-mat",
+    "zone": "Desk",
+    "name": "Desk mat",
+    "per": "occupant",
+    "base_query": "desk mat",
+    "price": {
+      "save": [
+        10,
+        18
+      ],
+      "mid": [
+        20,
+        35
+      ],
+      "splurge": [
+        40,
+        70
+      ]
+    },
+    "size_rule": "desk_mat"
+  },
+  {
+    "id": "chair-cushion",
+    "zone": "Desk",
+    "name": "Chair cushion",
+    "per": "occupant",
+    "base_query": "chair seat cushion",
+    "price": {
+      "save": [
+        12,
+        20
+      ],
+      "mid": [
+        20,
+        40
+      ],
+      "splurge": [
+        45,
+        80
+      ]
+    }
+  },
+  {
+    "id": "bulletin",
+    "zone": "Desk",
+    "name": "Bulletin / pegboard",
+    "per": "occupant",
+    "base_query": "no damage pegboard",
+    "price": {
+      "save": [
+        15,
+        25
+      ],
+      "mid": [
+        25,
+        45
+      ],
+      "splurge": [
+        50,
+        90
+      ]
+    },
+    "dorm_rules": [
+      "No nails/screws: use removable adhesive strips or hooks"
+    ]
+  },
+  {
+    "id": "hamper",
+    "zone": "Storage",
+    "name": "Laundry hamper",
+    "per": "occupant",
+    "base_query": "laundry hamper with handles",
+    "price": {
+      "save": [
+        15,
+        25
+      ],
+      "mid": [
+        30,
+        55
+      ],
+      "splurge": [
+        60,
+        120
+      ]
+    }
+  },
+  {
+    "id": "closet",
+    "zone": "Storage",
+    "name": "Hanging closet organizer + slim hangers",
+    "per": "occupant",
+    "base_query": "velvet slim hangers and hanging closet organizer",
+    "price": {
+      "save": [
+        20,
+        35
+      ],
+      "mid": [
+        35,
+        60
+      ],
+      "splurge": [
+        70,
+        120
+      ]
+    }
+  },
+  {
+    "id": "over-door",
+    "zone": "Storage",
+    "name": "Over-door organizer",
+    "per": "room",
+    "base_query": "over the door organizer",
+    "price": {
+      "save": [
+        12,
+        20
+      ],
+      "mid": [
+        20,
+        35
+      ],
+      "splurge": [
+        40,
+        70
+      ]
+    },
+    "required": false
+  },
+  {
+    "id": "seating",
+    "zone": "Comfort",
+    "name": "Floor cushion / pouf",
+    "per": "room",
+    "base_query": "floor pouf",
+    "price": {
+      "save": [
+        25,
+        45
+      ],
+      "mid": [
+        50,
+        100
+      ],
+      "splurge": [
+        120,
+        250
+      ]
+    },
+    "size_rule": "seating"
+  },
+  {
+    "id": "plants",
+    "zone": "Comfort",
+    "name": "Plants (real or faux)",
+    "per": "room",
+    "base_query": "faux plant in pot",
+    "price": {
+      "save": [
+        15,
+        30
+      ],
+      "mid": [
+        35,
+        70
+      ],
+      "splurge": [
+        80,
+        160
+      ]
+    }
+  },
+  {
+    "id": "decor",
+    "zone": "Comfort",
+    "name": "Styling accents",
+    "per": "occupant",
+    "base_query": "decor accents",
+    "price": {
+      "save": [
+        15,
+        30
+      ],
+      "mid": [
+        35,
+        70
+      ],
+      "splurge": [
+        80,
+        160
+      ]
+    },
+    "size_rule": "decor"
+  },
+  {
+    "id": "power",
+    "zone": "Comfort",
+    "name": "Surge-protected power strip",
+    "per": "room",
+    "base_query": "surge protector power strip with usb",
+    "price": {
+      "save": [
+        15,
+        25
+      ],
+      "mid": [
+        25,
+        40
+      ],
+      "splurge": [
+        40,
+        60
+      ]
+    },
+    "dorm_rules": [
+      "Surge-protected and UL-listed; most schools ban extension cords without surge protection"
+    ]
+  }
+]

@@ -1,0 +1,120 @@
+{
+  "id": "coastal-calm",
+  "name": "Coastal Calm",
+  "tagline": "Salt air, linen and soft blues.",
+  "description": "Relaxed California-coastal calm: layered warm whites and sand, washed linen, natural fiber and weathered wood, with quiet notes of sea-glass blue. Effortless, airy and timeless rather than nautical-themed.",
+  "palette": [
+    {
+      "name": "Salt White",
+      "hex": "#F7F4EF",
+      "role": "base"
+    },
+    {
+      "name": "Sand",
+      "hex": "#DCD2C4",
+      "role": "secondary"
+    },
+    {
+      "name": "Driftwood",
+      "hex": "#A39684",
+      "role": "wood"
+    },
+    {
+      "name": "Sea Glass",
+      "hex": "#A9BEC4",
+      "role": "accent"
+    },
+    {
+      "name": "Dune Grass",
+      "hex": "#B8B49A",
+      "role": "accent"
+    },
+    {
+      "name": "Brushed Brass",
+      "hex": "#B89B6A",
+      "role": "metal"
+    }
+  ],
+  "materials": [
+    "rattan",
+    "jute",
+    "bleached oak",
+    "washed linen",
+    "ceramic",
+    "seagrass"
+  ],
+  "textiles": [
+    "stonewashed linen",
+    "waffle-weave cotton",
+    "chunky knit",
+    "gauze"
+  ],
+  "patterns": [
+    "thin ticking stripe",
+    "subtle chambray",
+    "solid textured weaves"
+  ],
+  "bedding_options": [
+    "stonewashed white linen duvet with sand linen sheets and a chunky oatmeal knit throw",
+    "pale sea-glass blue gauze quilt over white percale with striped lumbar pillow",
+    "white matelass\u00e9 coverlet layered with a sand waffle blanket folded at the foot"
+  ],
+  "headboard_options": [
+    "upholstered natural linen panel headboard hung with removable strips",
+    "woven rattan headboard panel mounted with removable hooks",
+    "oversized arched painted-on-tape headboard shape in warm sand"
+  ],
+  "focal_wall_options": [
+    "peel-and-stick grasscloth-look wallpaper in natural",
+    "soft white board-and-batten effect using removable peel-and-stick trim",
+    "peel-and-stick watercolor coastal stripe wallpaper in sea-glass blue"
+  ],
+  "rug_options": [
+    "natural jute rug with cream fringe",
+    "cream and sand flatweave rug with thin stripe",
+    "washable low-pile vintage-style rug in faded blue and cream"
+  ],
+  "lighting_options": [
+    "woven rattan plug-in pendant swagged from the ceiling",
+    "ceramic table lamp with linen shade",
+    "plug-in brass picture-light sconces"
+  ],
+  "art_options": [
+    "set of abstract coastal landscape prints in oak frames",
+    "oversized calm sea photography print",
+    "vintage botanical seaweed prints matted in white frames"
+  ],
+  "accent_decor": [
+    "dried pampas in a ceramic vase",
+    "coral-toned seashell dish",
+    "stack of linen-bound books",
+    "woven basket",
+    "sea-glass blue vase"
+  ],
+  "photography": "bright editorial interior photography, soft diffused natural daylight from the window, realistic materials and textures, styled but lived-in, shot for a design magazine",
+  "avoid": [
+    "people",
+    "text",
+    "watermark",
+    "logo",
+    "distorted furniture",
+    "extra beds",
+    "cluttered mess",
+    "fisheye distortion",
+    "cartoon",
+    "CGI look",
+    "oversaturated",
+    "anchors",
+    "nautical rope",
+    "navy and red",
+    "beach signs"
+  ],
+  "shopping_keywords": [
+    "linen",
+    "natural",
+    "coastal",
+    "jute",
+    "rattan",
+    "neutral"
+  ]
+}

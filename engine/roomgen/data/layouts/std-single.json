@@ -1,0 +1,174 @@
+{
+  "id": "std-single",
+  "name": "Classic Single",
+  "occupants": 1,
+  "width": 132,
+  "length": 156,
+  "ceiling": 96,
+  "covers": "Singles 10'-12' wide x 11'-16' long",
+  "openings": [
+    {
+      "kind": "door",
+      "wall": "door",
+      "offset": 84,
+      "width": 36
+    },
+    {
+      "kind": "window",
+      "wall": "window",
+      "offset": 42,
+      "width": 48,
+      "sill": 30,
+      "height": 60
+    }
+  ],
+  "finishes": "painted white cinderblock walls, light gray vinyl plank floor, 8 ft ceiling, university-issued light maple wood-laminate furniture, one window with white roller blind",
+  "arrangements": [
+    {
+      "id": "wall-bed",
+      "name": "Bed on Wall",
+      "description": "A single dorm room about 11 ft wide and 13 ft long. The door is at the right end of the near wall; a tall wardrobe stands in the near left corner with a dresser beside it. One twin XL bed runs lengthwise along the left wall toward the window. A desk with chair faces the window wall in the far right corner. Open floor fills the right half of the room.",
+      "furniture": [
+        {
+          "id": "wardrobe-A",
+          "kind": "wardrobe",
+          "occupant": "A",
+          "x": 0,
+          "y": 0,
+          "w": 36,
+          "d": 24,
+          "h": 72,
+          "elevated": 0,
+          "note": ""
+        },
+        {
+          "id": "dresser-A",
+          "kind": "dresser",
+          "occupant": "A",
+          "x": 0,
+          "y": 30,
+          "w": 24,
+          "d": 30,
+          "h": 30,
+          "elevated": 0,
+          "note": ""
+        },
+        {
+          "id": "bed-A",
+          "kind": "bed",
+          "occupant": "A",
+          "x": 0,
+          "y": 66,
+          "w": 38,
+          "d": 86,
+          "h": 24,
+          "elevated": 0,
+          "note": ""
+        },
+        {
+          "id": "desk-A",
+          "kind": "desk",
+          "occupant": "A",
+          "x": 84,
+          "y": 132,
+          "w": 48,
+          "d": 24,
+          "h": 30,
+          "elevated": 0,
+          "note": ""
+        },
+        {
+          "id": "chair-A",
+          "kind": "chair",
+          "occupant": "A",
+          "x": 98,
+          "y": 108,
+          "w": 20,
+          "d": 20,
+          "h": 32,
+          "elevated": 0,
+          "note": ""
+        }
+      ],
+      "open_floor": [
+        40,
+        30,
+        80,
+        76
+      ]
+    },
+    {
+      "id": "lofted",
+      "name": "Lofted",
+      "description": "A single dorm room about 11 ft wide and 13 ft long, door at the right end of the near wall, tall wardrobe in the near left corner. The twin XL bed is lofted high along the left wall toward the window with a desk and dresser tucked underneath, freeing the right half of the room for a lounge chair and floor space.",
+      "furniture": [
+        {
+          "id": "wardrobe-A",
+          "kind": "wardrobe",
+          "occupant": "A",
+          "x": 0,
+          "y": 0,
+          "w": 36,
+          "d": 24,
+          "h": 72,
+          "elevated": 0,
+          "note": ""
+        },
+        {
+          "id": "bed-A",
+          "kind": "bed",
+          "occupant": "A",
+          "x": 0,
+          "y": 70,
+          "w": 38,
+          "d": 86,
+          "h": 8,
+          "elevated": 60,
+          "note": ""
+        },
+        {
+          "id": "desk-A",
+          "kind": "desk",
+          "occupant": "A",
+          "x": 0,
+          "y": 76,
+          "w": 24,
+          "d": 48,
+          "h": 30,
+          "elevated": 0,
+          "note": ""
+        },
+        {
+          "id": "dresser-A",
+          "kind": "dresser",
+          "occupant": "A",
+          "x": 0,
+          "y": 126,
+          "w": 24,
+          "d": 30,
+          "h": 30,
+          "elevated": 0,
+          "note": ""
+        },
+        {
+          "id": "chair-A",
+          "kind": "chair",
+          "occupant": "A",
+          "x": 28,
+          "y": 90,
+          "w": 20,
+          "d": 20,
+          "h": 32,
+          "elevated": 0,
+          "note": ""
+        }
+      ],
+      "open_floor": [
+        40,
+        30,
+        80,
+        110
+      ]
+    }
+  ]
+}

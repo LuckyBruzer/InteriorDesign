@@ -1,0 +1,378 @@
+{
+  "id": "std-triple",
+  "name": "Classic Triple",
+  "occupants": 3,
+  "width": 192,
+  "length": 216,
+  "ceiling": 96,
+  "covers": "Triples 15'-18' wide x 15'-22' long",
+  "openings": [
+    {
+      "kind": "door",
+      "wall": "door",
+      "offset": 78,
+      "width": 36
+    },
+    {
+      "kind": "window",
+      "wall": "window",
+      "offset": 72,
+      "width": 48,
+      "sill": 30,
+      "height": 60
+    }
+  ],
+  "finishes": "painted white cinderblock walls, light gray vinyl plank floor, 8 ft ceiling, university-issued light maple wood-laminate furniture, one window with white roller blind",
+  "arrangements": [
+    {
+      "id": "bunk-plus-single",
+      "name": "Bunk + Single",
+      "description": "A large triple dorm room about 16 ft wide and 18 ft long. The door is centered on the near wall with three wardrobes along that wall. A twin XL bunk bed runs along the left wall toward the window; a third twin XL bed, raised with a dresser underneath, runs along the right wall. Desks sit ahead of each bed on the side walls and a third desk faces the far wall beside the window, with two dressers beneath the window. A wide open floor fills the center.",
+      "furniture": [
+        {
+          "id": "wardrobe-A",
+          "kind": "wardrobe",
+          "occupant": "A",
+          "x": 0,
+          "y": 0,
+          "w": 36,
+          "d": 24,
+          "h": 72,
+          "elevated": 0,
+          "note": ""
+        },
+        {
+          "id": "wardrobe-B",
+          "kind": "wardrobe",
+          "occupant": "B",
+          "x": 36,
+          "y": 0,
+          "w": 36,
+          "d": 24,
+          "h": 72,
+          "elevated": 0,
+          "note": ""
+        },
+        {
+          "id": "wardrobe-C",
+          "kind": "wardrobe",
+          "occupant": "C",
+          "x": 156,
+          "y": 0,
+          "w": 36,
+          "d": 24,
+          "h": 72,
+          "elevated": 0,
+          "note": ""
+        },
+        {
+          "id": "bed-A",
+          "kind": "bed",
+          "occupant": "A",
+          "x": 0,
+          "y": 110,
+          "w": 38,
+          "d": 86,
+          "h": 24,
+          "elevated": 0,
+          "note": "bottom bunk"
+        },
+        {
+          "id": "bed-B",
+          "kind": "bed",
+          "occupant": "B",
+          "x": 0,
+          "y": 110,
+          "w": 38,
+          "d": 86,
+          "h": 8,
+          "elevated": 54,
+          "note": "top bunk"
+        },
+        {
+          "id": "bed-C",
+          "kind": "bed",
+          "occupant": "C",
+          "x": 154,
+          "y": 110,
+          "w": 38,
+          "d": 86,
+          "h": 38,
+          "elevated": 32,
+          "note": ""
+        },
+        {
+          "id": "dresser-C",
+          "kind": "dresser",
+          "occupant": "C",
+          "x": 158,
+          "y": 114,
+          "w": 30,
+          "d": 24,
+          "h": 30,
+          "elevated": 0,
+          "note": "under raised bed"
+        },
+        {
+          "id": "desk-A",
+          "kind": "desk",
+          "occupant": "A",
+          "x": 0,
+          "y": 60,
+          "w": 24,
+          "d": 48,
+          "h": 30,
+          "elevated": 0,
+          "note": ""
+        },
+        {
+          "id": "desk-C",
+          "kind": "desk",
+          "occupant": "C",
+          "x": 168,
+          "y": 60,
+          "w": 24,
+          "d": 48,
+          "h": 30,
+          "elevated": 0,
+          "note": ""
+        },
+        {
+          "id": "desk-B",
+          "kind": "desk",
+          "occupant": "B",
+          "x": 44,
+          "y": 192,
+          "w": 48,
+          "d": 24,
+          "h": 30,
+          "elevated": 0,
+          "note": ""
+        },
+        {
+          "id": "dresser-A",
+          "kind": "dresser",
+          "occupant": "A",
+          "x": 94,
+          "y": 192,
+          "w": 30,
+          "d": 24,
+          "h": 30,
+          "elevated": 0,
+          "note": ""
+        },
+        {
+          "id": "dresser-B",
+          "kind": "dresser",
+          "occupant": "B",
+          "x": 124,
+          "y": 192,
+          "w": 30,
+          "d": 24,
+          "h": 30,
+          "elevated": 0,
+          "note": ""
+        },
+        {
+          "id": "chair-A",
+          "kind": "chair",
+          "occupant": "A",
+          "x": 28,
+          "y": 74,
+          "w": 20,
+          "d": 20,
+          "h": 32,
+          "elevated": 0,
+          "note": ""
+        },
+        {
+          "id": "chair-C",
+          "kind": "chair",
+          "occupant": "C",
+          "x": 144,
+          "y": 74,
+          "w": 20,
+          "d": 20,
+          "h": 32,
+          "elevated": 0,
+          "note": ""
+        },
+        {
+          "id": "chair-B",
+          "kind": "chair",
+          "occupant": "B",
+          "x": 58,
+          "y": 168,
+          "w": 20,
+          "d": 20,
+          "h": 32,
+          "elevated": 0,
+          "note": ""
+        }
+      ],
+      "open_floor": [
+        44,
+        36,
+        104,
+        130
+      ]
+    },
+    {
+      "id": "all-lofted",
+      "name": "Three Lofts",
+      "description": "A large triple dorm room about 16 ft wide and 18 ft long, door centered on the near wall with three wardrobes. Three twin XL beds are lofted high in a U: one along the left wall, one along the right wall, and one crosswise beneath the window, each with a desk and dresser underneath. A large open lounge floor fills the center and front of the room.",
+      "furniture": [
+        {
+          "id": "wardrobe-A",
+          "kind": "wardrobe",
+          "occupant": "A",
+          "x": 0,
+          "y": 0,
+          "w": 36,
+          "d": 24,
+          "h": 72,
+          "elevated": 0,
+          "note": ""
+        },
+        {
+          "id": "wardrobe-B",
+          "kind": "wardrobe",
+          "occupant": "B",
+          "x": 36,
+          "y": 0,
+          "w": 36,
+          "d": 24,
+          "h": 72,
+          "elevated": 0,
+          "note": ""
+        },
+        {
+          "id": "wardrobe-C",
+          "kind": "wardrobe",
+          "occupant": "C",
+          "x": 156,
+          "y": 0,
+          "w": 36,
+          "d": 24,
+          "h": 72,
+          "elevated": 0,
+          "note": ""
+        },
+        {
+          "id": "bed-A",
+          "kind": "bed",
+          "occupant": "A",
+          "x": 0,
+          "y": 92,
+          "w": 38,
+          "d": 86,
+          "h": 8,
+          "elevated": 60,
+          "note": ""
+        },
+        {
+          "id": "desk-A",
+          "kind": "desk",
+          "occupant": "A",
+          "x": 0,
+          "y": 98,
+          "w": 24,
+          "d": 48,
+          "h": 30,
+          "elevated": 0,
+          "note": ""
+        },
+        {
+          "id": "dresser-A",
+          "kind": "dresser",
+          "occupant": "A",
+          "x": 0,
+          "y": 148,
+          "w": 24,
+          "d": 30,
+          "h": 30,
+          "elevated": 0,
+          "note": ""
+        },
+        {
+          "id": "bed-C",
+          "kind": "bed",
+          "occupant": "C",
+          "x": 154,
+          "y": 92,
+          "w": 38,
+          "d": 86,
+          "h": 8,
+          "elevated": 60,
+          "note": ""
+        },
+        {
+          "id": "desk-C",
+          "kind": "desk",
+          "occupant": "C",
+          "x": 168,
+          "y": 98,
+          "w": 24,
+          "d": 48,
+          "h": 30,
+          "elevated": 0,
+          "note": ""
+        },
+        {
+          "id": "dresser-C",
+          "kind": "dresser",
+          "occupant": "C",
+          "x": 168,
+          "y": 148,
+          "w": 24,
+          "d": 30,
+          "h": 30,
+          "elevated": 0,
+          "note": ""
+        },
+        {
+          "id": "bed-B",
+          "kind": "bed",
+          "occupant": "B",
+          "x": 53,
+          "y": 178,
+          "w": 86,
+          "d": 38,
+          "h": 8,
+          "elevated": 60,
+          "note": ""
+        },
+        {
+          "id": "desk-B",
+          "kind": "desk",
+          "occupant": "B",
+          "x": 59,
+          "y": 192,
+          "w": 48,
+          "d": 24,
+          "h": 30,
+          "elevated": 0,
+          "note": ""
+        },
+        {
+          "id": "dresser-B",
+          "kind": "dresser",
+          "occupant": "B",
+          "x": 109,
+          "y": 192,
+          "w": 30,
+          "d": 24,
+          "h": 30,
+          "elevated": 0,
+          "note": ""
+        }
+      ],
+      "open_floor": [
+        44,
+        36,
+        104,
+        130
+      ]
+    }
+  ]
+}
