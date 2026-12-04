@@ -1,8 +1,8 @@
-"""Typed schemas for layouts, aesthetics, product slots and generated designs.
+"""Typed schemas for property layouts, aesthetics, the product catalog and generated designs.
 
-All dimensions are in INCHES. Room coordinate system (top-down plan):
-  x = across the room's width (0 = left wall when standing in the doorway)
-  y = along the room's length (0 = door wall, max = window wall)
+All dimensions are in INCHES. Each room has its own top-down coordinate system:
+  x = across the room's width (0 = left wall when standing in the room's entry doorway)
+  y = along the room's length (0 = entry/near wall, max = far wall)
 """
 from __future__ import annotations
 
@@ -10,57 +10,89 @@ from typing import Literal, Optional
 
 from pydantic import BaseModel, Field
 
-Wall = Literal["door", "window", "left", "right"]
+Wall = Literal["near", "far", "left", "right"]
+RoomKind = Literal["living", "kitchen", "bedroom", "bath", "outdoor", "loft"]
+FurnitureKind = Literal[
+    # purchasable
+    "sofa", "sleeper_sofa", "sectional", "accent_chair", "coffee_table", "side_table", "media_console", "tv",
+    "dining_table", "dining_chair", "dining_bench", "bar_stool", "bed", "bunk_bed", "daybed", "nightstand",
+    "dresser", "desk", "desk_chair", "luggage_rack", "bed_bench", "console_table",
+    "outdoor_sofa", "outdoor_chair", "outdoor_table", "outdoor_dining_table", "outdoor_dining_chair", "fire_pit",
+    # fixed: part of the property, drawn on plans but never bought
+    "counter", "island", "vanity", "toilet", "tub", "shower", "fireplace", "hot_tub",
+]
+FIXED_KINDS = {"counter", "island", "vanity", "toilet", "tub", "shower", "fireplace", "hot_tub"}
+BedSize = Literal["twin", "full", "queen", "king", "twin-twin", "twin-full"]
 
 
 # ---------------------------------------------------------------- layouts
 class Opening(BaseModel):
-    kind: Literal["door", "window", "bath_door", "closet"]
+    kind: Literal["door", "window", "slider", "opening"]
     wall: Wall
     offset: float = Field(description="Distance from the wall's start corner to the opening's near edge")
     width: float
-    sill: float = 0  # windows only
+    sill: float = 0
     height: float = 80
 
 
 class Furniture(BaseModel):
     id: str
-    kind: Literal["bed", "desk", "chair", "dresser", "wardrobe", "nightstand", "shelf"]
-    occupant: Optional[str] = None  # "A", "B", "C" or None for shared
+    kind: FurnitureKind
     x: float
     y: float
     w: float  # size along x
     d: float  # size along y
     h: float = 30
-    elevated: float = 0  # height of the underside off the floor (lofted bed etc.)
+    elevated: float = 0  # underside height off the floor (wall-mounted TV etc.)
+    size: Optional[BedSize] = None  # beds / bunks / sleeper sofas
     note: str = ""
+
+    @property
+    def fixed(self) -> bool:
+        return self.kind in FIXED_KINDS
 
 
 class Camera(BaseModel):
     id: str
     label: str
-    description: str  # natural-language framing used in prompts
+    description: str
+
+
+class Room(BaseModel):
+    id: str
+    kind: RoomKind
+    name: str
+    width: float
+    length: float
+    ceiling: float = 96
+    openings: list[Opening] = []
+    description: str  # natural-language spatial description used in prompts
+    furniture: list[Furniture] = []
+    rug_zone: Optional[tuple[float, float, float, float]] = None  # x, y, w, d of the main seating/rug area
+    cameras: list[Camera] = []  # empty -> defaults for the room kind
 
 
 class Arrangement(BaseModel):
     id: str
     name: str
-    description: str  # natural-language spatial description used in prompts
-    furniture: list[Furniture]
-    open_floor: tuple[float, float, float, float]  # x, y, w, d: main walkable area for the rug
-    cameras: list[Camera] = []  # empty -> default camera set in prompt_builder
+    description: str
+    sleeps: int
+    rooms: list[Room]
+
+    def room(self, room_id: str) -> Room:
+        return next(r for r in self.rooms if r.id == room_id)
 
 
-class Layout(BaseModel):
+class Property(BaseModel):
     id: str
     name: str
-    occupants: int
-    width: float
-    length: float
-    ceiling: float = 96
-    covers: str  # human-readable adaptation range
-    openings: list[Opening]
-    finishes: str  # baseline institutional finishes for render realism
+    kind: Literal["condo", "house", "cabin"]
+    bedrooms: int
+    baths: float
+    sqft: int
+    covers: str  # adaptation range
+    markets: str  # where this property type dominates
+    finishes: str  # baseline finishes for render realism
     arrangements: list[Arrangement]
 
     def arrangement(self, arr_id: Optional[str]) -> Arrangement:
@@ -70,9 +102,6 @@ class Layout(BaseModel):
             if a.id == arr_id:
                 return a
         raise KeyError(f"{self.id} has no arrangement {arr_id!r}; options: {[a.id for a in self.arrangements]}")
-
-    def window(self) -> Optional[Opening]:
-        return next((o for o in self.openings if o.kind == "window"), None)
 
 
 # --------------------------------------------------------------- aesthetics
@@ -87,49 +116,55 @@ class Aesthetic(BaseModel):
     name: str
     tagline: str
     description: str = Field(description="2-3 sentence art direction")
+    guest_appeal: str = Field(description="Which guests and markets this look books best with, and why")
     palette: list[Swatch] = Field(min_length=4, max_length=8)
     materials: list[str]
     textiles: list[str]
     patterns: list[str]
-    bedding_options: list[str] = Field(min_length=3, description="distinct bedding looks to rotate across variants")
-    headboard_options: list[str] = Field(min_length=3, description="renter/dorm-safe headboard treatments")
-    focal_wall_options: list[str] = Field(min_length=3, description="removable wall treatments behind beds")
+    sofa_options: list[str] = Field(min_length=3, description="sofa looks in durable performance fabrics or leather")
+    bed_options: list[str] = Field(min_length=3, description="bed frame + headboard looks")
+    bedding_options: list[str] = Field(min_length=3, description="distinct bedding looks to rotate across bedrooms")
+    focal_wall_options: list[str] = Field(min_length=3, description="paint, limewash, wallpaper or paneling feature walls")
     rug_options: list[str] = Field(min_length=3)
-    lighting_options: list[str] = Field(min_length=3, description="plug-in/clip-on statement lighting")
+    lighting_options: list[str] = Field(min_length=3, description="statement fixtures and lamps")
     art_options: list[str] = Field(min_length=3, description="art / gallery wall themes")
+    signature_options: list[str] = Field(min_length=3, description="the Instagrammable 'photo moment' that sells the listing")
+    outdoor_options: list[str] = Field(min_length=3, description="patio/deck styling")
     accent_decor: list[str]
     photography: str = Field(description="render photography direction")
     avoid: list[str] = Field(description="negative prompt terms")
-    shopping_keywords: list[str] = Field(description="style words to append to product searches, e.g. 'linen', 'rattan'")
+    shopping_keywords: list[str] = Field(description="style words appended to product searches")
 
 
-# ----------------------------------------------------------------- products
-class ProductSlot(BaseModel):
+# ----------------------------------------------------------------- catalog
+Tier = Literal["save", "mid", "splurge"]
+
+
+class CatalogItem(BaseModel):
     id: str
-    zone: Literal["Bed", "Desk", "Walls", "Floor", "Light", "Storage", "Window", "Comfort"]
+    zone: str
     name: str
-    per: Literal["occupant", "room"]
     base_query: str
-    size_rule: Optional[str] = None  # key into layout_fit sizing functions
-    qty: int = 1
-    price: dict[str, list[float]]  # tier -> [low, high] USD
-    dorm_rules: list[str] = []
-    required: bool = True
-    when: Optional[str] = None  # condition key, e.g. "lofted", "not_lofted"
+    price: dict[str, list[float]]  # tier -> [low, high] USD, per unit
+    qty_rule: str = "1"  # "N" | "per_sleeps:N" | "per_window:N" | "per_bed:N" | "per_bath:N" | "per_nightstand:N"
+    size_rule: Optional[str] = None
+    style_key: Optional[str] = None  # VariantChoices attribute that drives the look; None = functional item
+    rules: list[str] = []  # durability / safety / turnover notes
+    when: Optional[str] = None  # condition key, see shopping._when_ok
 
 
 class ShoppingItem(BaseModel):
-    slot_id: str
+    item_id: str
+    room: str  # room name, or "Whole home"
     zone: str
     name: str
-    occupant: Optional[str]
     qty: int
     spec: str
     style_direction: str
     search_query: str
-    price_range: list[float]
+    price_range: list[float]  # per unit
     links: dict[str, str]
-    dorm_rules: list[str]
+    rules: list[str]
     product_url: Optional[str] = None  # filled when a human/agent curates a specific SKU
 
 
@@ -137,25 +172,29 @@ class ShoppingItem(BaseModel):
 class VariantChoices(BaseModel):
     seed: int
     accent: str
-    bedding: dict[str, str]  # occupant -> bedding look (roommates coordinate, not match)
-    headboard: str
+    sofa: str
+    bed_style: str
+    bedding: dict[str, str]  # bedroom id -> bedding look
     focal_wall: str
     rug: str
     lighting: str
     art: str
+    signature: str
+    outdoor: str
     decor: list[str]
 
 
 class Design(BaseModel):
     id: str
     name: str
-    layout_id: str
+    property_id: str
     arrangement_id: str
     aesthetic_id: str
-    tier: Literal["save", "mid", "splurge"]
+    tier: Tier
+    sleeps: int
     choices: VariantChoices
     fit: dict
-    prompts: dict[str, str]  # camera id -> positive prompt
+    prompts: dict[str, str]  # "room:camera" -> positive prompt
     negative_prompt: str
     shopping_list: list[ShoppingItem]
     estimated_total: list[float]

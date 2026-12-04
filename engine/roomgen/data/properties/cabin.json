@@ -1,0 +1,1040 @@
+{
+  "id": "cabin",
+  "name": "A-Frame Cabin",
+  "kind": "cabin",
+  "bedrooms": 2,
+  "baths": 1,
+  "sqft": 950,
+  "covers": "2BR cabins and A-frames 800-1,200 sq ft with a sleeping loft",
+  "markets": "Mountain, lake and forest leisure markets; couples and small groups; the most photographed STR property type",
+  "finishes": "light whitewashed wood plank walls and vaulted ceiling, wide-plank oak floors, black window frames, wood-burning stove, forest views",
+  "arrangements": [
+    {
+      "id": "standard",
+      "name": "Queen + Bunks + Loft Queen",
+      "sleeps": 6,
+      "description": "Queen bedroom, twin bunk room and a queen loft.",
+      "rooms": [
+        {
+          "id": "great-room",
+          "kind": "living",
+          "name": "Great Room",
+          "width": 192,
+          "length": 240,
+          "ceiling": 180,
+          "openings": [
+            {
+              "kind": "door",
+              "wall": "near",
+              "offset": 150,
+              "width": 36,
+              "sill": 0,
+              "height": 80
+            },
+            {
+              "kind": "window",
+              "wall": "far",
+              "offset": 10,
+              "width": 172,
+              "sill": 20,
+              "height": 140
+            }
+          ],
+          "description": "A vaulted great room about 16 ft by 20 ft with a tall wall of windows on the far wall and a wood-burning stove centered in front of it. A sofa faces the stove with a long coffee table and an accent chair on each side. Near the entry, a farmhouse dining table has a bench on one side and chairs on the other.",
+          "furniture": [
+            {
+              "id": "stove",
+              "kind": "fireplace",
+              "x": 76,
+              "y": 210,
+              "w": 40,
+              "d": 30,
+              "h": 36,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "sofa",
+              "kind": "sofa",
+              "x": 54,
+              "y": 96,
+              "w": 84,
+              "d": 38,
+              "h": 34,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "coffee-table",
+              "kind": "coffee_table",
+              "x": 72,
+              "y": 146,
+              "w": 48,
+              "d": 24,
+              "h": 17,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "chair-1",
+              "kind": "accent_chair",
+              "x": 10,
+              "y": 150,
+              "w": 32,
+              "d": 34,
+              "h": 32,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "chair-2",
+              "kind": "accent_chair",
+              "x": 150,
+              "y": 150,
+              "w": 32,
+              "d": 34,
+              "h": 32,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "table",
+              "kind": "dining_table",
+              "x": 30,
+              "y": 30,
+              "w": 72,
+              "d": 36,
+              "h": 30,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "bench",
+              "kind": "dining_bench",
+              "x": 36,
+              "y": 10,
+              "w": 60,
+              "d": 16,
+              "h": 18,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "chair-a",
+              "kind": "dining_chair",
+              "x": 36,
+              "y": 70,
+              "w": 20,
+              "d": 20,
+              "h": 32,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "chair-b",
+              "kind": "dining_chair",
+              "x": 76,
+              "y": 70,
+              "w": 20,
+              "d": 20,
+              "h": 32,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "chair-c",
+              "kind": "dining_chair",
+              "x": 6,
+              "y": 38,
+              "w": 20,
+              "d": 20,
+              "h": 32,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "chair-d",
+              "kind": "dining_chair",
+              "x": 106,
+              "y": 38,
+              "w": 20,
+              "d": 20,
+              "h": 32,
+              "elevated": 0,
+              "note": ""
+            }
+          ],
+          "rug_zone": [
+            28,
+            120,
+            136,
+            96
+          ]
+        },
+        {
+          "id": "kitchen",
+          "kind": "kitchen",
+          "name": "Kitchen",
+          "width": 120,
+          "length": 144,
+          "ceiling": 96,
+          "openings": [
+            {
+              "kind": "opening",
+              "wall": "right",
+              "offset": 40,
+              "width": 60,
+              "sill": 0,
+              "height": 80
+            },
+            {
+              "kind": "window",
+              "wall": "near",
+              "offset": 40,
+              "width": 40,
+              "sill": 40,
+              "height": 40
+            }
+          ],
+          "description": "A cabin kitchen with white shaker cabinets and butcher-block counters in an L along the near and left walls, open shelving, and a window over the sink.",
+          "furniture": [
+            {
+              "id": "counter-1",
+              "kind": "counter",
+              "x": 0,
+              "y": 0,
+              "w": 120,
+              "d": 26,
+              "h": 36,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "counter-2",
+              "kind": "counter",
+              "x": 0,
+              "y": 26,
+              "w": 26,
+              "d": 80,
+              "h": 36,
+              "elevated": 0,
+              "note": ""
+            }
+          ]
+        },
+        {
+          "id": "bedroom-1",
+          "kind": "bedroom",
+          "name": "Bedroom 1",
+          "width": 144,
+          "length": 144,
+          "ceiling": 96,
+          "openings": [
+            {
+              "kind": "door",
+              "wall": "near",
+              "offset": 100,
+              "width": 32,
+              "sill": 0,
+              "height": 80
+            },
+            {
+              "kind": "window",
+              "wall": "left",
+              "offset": 50,
+              "width": 48,
+              "sill": 30,
+              "height": 56
+            }
+          ],
+          "description": "A cozy cabin bedroom about 12 ft square with a queen bed centered on the far wall between two nightstands and a window looking into the trees.",
+          "furniture": [
+            {
+              "id": "bed",
+              "kind": "bed",
+              "x": 40,
+              "y": 58,
+              "w": 64,
+              "d": 86,
+              "h": 26,
+              "elevated": 0,
+              "note": "",
+              "size": "queen"
+            },
+            {
+              "id": "nightstand-1",
+              "kind": "nightstand",
+              "x": 18,
+              "y": 128,
+              "w": 20,
+              "d": 16,
+              "h": 24,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "nightstand-2",
+              "kind": "nightstand",
+              "x": 106,
+              "y": 128,
+              "w": 20,
+              "d": 16,
+              "h": 24,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "dresser",
+              "kind": "dresser",
+              "x": 10,
+              "y": 0,
+              "w": 48,
+              "d": 18,
+              "h": 32,
+              "elevated": 0,
+              "note": ""
+            }
+          ]
+        },
+        {
+          "id": "bedroom-2",
+          "kind": "bedroom",
+          "name": "Bunk Room",
+          "width": 120,
+          "length": 132,
+          "ceiling": 96,
+          "openings": [
+            {
+              "kind": "door",
+              "wall": "near",
+              "offset": 80,
+              "width": 32,
+              "sill": 0,
+              "height": 80
+            },
+            {
+              "kind": "window",
+              "wall": "far",
+              "offset": 60,
+              "width": 36,
+              "sill": 30,
+              "height": 48
+            }
+          ],
+          "description": "A small bunk room about 10 ft by 11 ft with a twin-over-twin bunk bed along the left wall and a compact dresser on the right wall.",
+          "furniture": [
+            {
+              "id": "bunk",
+              "kind": "bunk_bed",
+              "x": 0,
+              "y": 52,
+              "w": 42,
+              "d": 80,
+              "h": 68,
+              "elevated": 0,
+              "note": "",
+              "size": "twin-twin"
+            },
+            {
+              "id": "dresser",
+              "kind": "dresser",
+              "x": 102,
+              "y": 60,
+              "w": 18,
+              "d": 48,
+              "h": 32,
+              "elevated": 0,
+              "note": ""
+            }
+          ]
+        },
+        {
+          "id": "loft",
+          "kind": "loft",
+          "name": "Sleeping Loft",
+          "width": 144,
+          "length": 168,
+          "ceiling": 96,
+          "openings": [
+            {
+              "kind": "opening",
+              "wall": "near",
+              "offset": 50,
+              "width": 40,
+              "sill": 0,
+              "height": 80
+            },
+            {
+              "kind": "window",
+              "wall": "far",
+              "offset": 52,
+              "width": 40,
+              "sill": 20,
+              "height": 40
+            }
+          ],
+          "description": "An open sleeping loft under the sloped A-frame ceiling, about 12 ft by 14 ft, with a queen bed centered under the peak and a triangular window at the far gable end.",
+          "furniture": [
+            {
+              "id": "bed",
+              "kind": "bed",
+              "x": 40,
+              "y": 82,
+              "w": 64,
+              "d": 86,
+              "h": 24,
+              "elevated": 0,
+              "note": "",
+              "size": "queen"
+            }
+          ]
+        },
+        {
+          "id": "bath",
+          "kind": "bath",
+          "name": "Bathroom",
+          "width": 60,
+          "length": 96,
+          "ceiling": 96,
+          "openings": [
+            {
+              "kind": "door",
+              "wall": "near",
+              "offset": 30,
+              "width": 28,
+              "sill": 0,
+              "height": 80
+            }
+          ],
+          "description": "A compact bathroom with a vanity and mirror on one side, toilet beside it, and a tub-shower with curtain at the far end. White tile.",
+          "furniture": [
+            {
+              "id": "vanity",
+              "kind": "vanity",
+              "x": 0,
+              "y": 0,
+              "w": 36,
+              "d": 22,
+              "h": 34,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "toilet",
+              "kind": "toilet",
+              "x": 0,
+              "y": 30,
+              "w": 20,
+              "d": 28,
+              "h": 30,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "tub",
+              "kind": "tub",
+              "x": 0,
+              "y": 66,
+              "w": 60,
+              "d": 30,
+              "h": 20,
+              "elevated": 0,
+              "note": ""
+            }
+          ]
+        },
+        {
+          "id": "deck",
+          "kind": "outdoor",
+          "name": "Deck & Hot Tub",
+          "width": 120,
+          "length": 240,
+          "ceiling": 96,
+          "openings": [
+            {
+              "kind": "door",
+              "wall": "near",
+              "offset": 80,
+              "width": 36,
+              "sill": 0,
+              "height": 80
+            }
+          ],
+          "description": "A wooden deck about 10 ft by 20 ft overlooking the forest: two adirondack chairs around a fire pit near the door and a hot tub at the far end.",
+          "furniture": [
+            {
+              "id": "chair-1",
+              "kind": "outdoor_chair",
+              "x": 10,
+              "y": 20,
+              "w": 30,
+              "d": 34,
+              "h": 34,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "chair-2",
+              "kind": "outdoor_chair",
+              "x": 62,
+              "y": 20,
+              "w": 30,
+              "d": 34,
+              "h": 34,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "fire-pit",
+              "kind": "fire_pit",
+              "x": 36,
+              "y": 70,
+              "w": 36,
+              "d": 36,
+              "h": 20,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "hot-tub",
+              "kind": "hot_tub",
+              "x": 18,
+              "y": 150,
+              "w": 84,
+              "d": 84,
+              "h": 36,
+              "elevated": 0,
+              "note": ""
+            }
+          ],
+          "rug_zone": [
+            0,
+            10,
+            110,
+            110
+          ]
+        }
+      ]
+    },
+    {
+      "id": "max-sleeps",
+      "name": "Max Sleeps",
+      "sleeps": 10,
+      "description": "Sleeper sofa, twin-over-full bunks and a loft daybed.",
+      "rooms": [
+        {
+          "id": "great-room",
+          "kind": "living",
+          "name": "Great Room",
+          "width": 192,
+          "length": 240,
+          "ceiling": 180,
+          "openings": [
+            {
+              "kind": "door",
+              "wall": "near",
+              "offset": 150,
+              "width": 36,
+              "sill": 0,
+              "height": 80
+            },
+            {
+              "kind": "window",
+              "wall": "far",
+              "offset": 10,
+              "width": 172,
+              "sill": 20,
+              "height": 140
+            }
+          ],
+          "description": "A vaulted great room about 16 ft by 20 ft with a tall wall of windows on the far wall and a wood-burning stove centered in front of it. A sofa faces the stove with a long coffee table and an accent chair on each side. Near the entry, a farmhouse dining table has a bench on one side and chairs on the other.",
+          "furniture": [
+            {
+              "id": "stove",
+              "kind": "fireplace",
+              "x": 76,
+              "y": 210,
+              "w": 40,
+              "d": 30,
+              "h": 36,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "sofa",
+              "kind": "sleeper_sofa",
+              "x": 54,
+              "y": 96,
+              "w": 84,
+              "d": 38,
+              "h": 34,
+              "elevated": 0,
+              "note": "",
+              "size": "queen"
+            },
+            {
+              "id": "coffee-table",
+              "kind": "coffee_table",
+              "x": 72,
+              "y": 146,
+              "w": 48,
+              "d": 24,
+              "h": 17,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "chair-1",
+              "kind": "accent_chair",
+              "x": 10,
+              "y": 150,
+              "w": 32,
+              "d": 34,
+              "h": 32,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "chair-2",
+              "kind": "accent_chair",
+              "x": 150,
+              "y": 150,
+              "w": 32,
+              "d": 34,
+              "h": 32,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "table",
+              "kind": "dining_table",
+              "x": 30,
+              "y": 30,
+              "w": 72,
+              "d": 36,
+              "h": 30,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "bench",
+              "kind": "dining_bench",
+              "x": 36,
+              "y": 10,
+              "w": 60,
+              "d": 16,
+              "h": 18,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "chair-a",
+              "kind": "dining_chair",
+              "x": 36,
+              "y": 70,
+              "w": 20,
+              "d": 20,
+              "h": 32,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "chair-b",
+              "kind": "dining_chair",
+              "x": 76,
+              "y": 70,
+              "w": 20,
+              "d": 20,
+              "h": 32,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "chair-c",
+              "kind": "dining_chair",
+              "x": 6,
+              "y": 38,
+              "w": 20,
+              "d": 20,
+              "h": 32,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "chair-d",
+              "kind": "dining_chair",
+              "x": 106,
+              "y": 38,
+              "w": 20,
+              "d": 20,
+              "h": 32,
+              "elevated": 0,
+              "note": ""
+            }
+          ],
+          "rug_zone": [
+            28,
+            120,
+            136,
+            96
+          ]
+        },
+        {
+          "id": "kitchen",
+          "kind": "kitchen",
+          "name": "Kitchen",
+          "width": 120,
+          "length": 144,
+          "ceiling": 96,
+          "openings": [
+            {
+              "kind": "opening",
+              "wall": "right",
+              "offset": 40,
+              "width": 60,
+              "sill": 0,
+              "height": 80
+            },
+            {
+              "kind": "window",
+              "wall": "near",
+              "offset": 40,
+              "width": 40,
+              "sill": 40,
+              "height": 40
+            }
+          ],
+          "description": "A cabin kitchen with white shaker cabinets and butcher-block counters in an L along the near and left walls, open shelving, and a window over the sink.",
+          "furniture": [
+            {
+              "id": "counter-1",
+              "kind": "counter",
+              "x": 0,
+              "y": 0,
+              "w": 120,
+              "d": 26,
+              "h": 36,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "counter-2",
+              "kind": "counter",
+              "x": 0,
+              "y": 26,
+              "w": 26,
+              "d": 80,
+              "h": 36,
+              "elevated": 0,
+              "note": ""
+            }
+          ]
+        },
+        {
+          "id": "bedroom-1",
+          "kind": "bedroom",
+          "name": "Bedroom 1",
+          "width": 144,
+          "length": 144,
+          "ceiling": 96,
+          "openings": [
+            {
+              "kind": "door",
+              "wall": "near",
+              "offset": 100,
+              "width": 32,
+              "sill": 0,
+              "height": 80
+            },
+            {
+              "kind": "window",
+              "wall": "left",
+              "offset": 50,
+              "width": 48,
+              "sill": 30,
+              "height": 56
+            }
+          ],
+          "description": "A cozy cabin bedroom about 12 ft square with a queen bed centered on the far wall between two nightstands and a window looking into the trees.",
+          "furniture": [
+            {
+              "id": "bed",
+              "kind": "bed",
+              "x": 40,
+              "y": 58,
+              "w": 64,
+              "d": 86,
+              "h": 26,
+              "elevated": 0,
+              "note": "",
+              "size": "queen"
+            },
+            {
+              "id": "nightstand-1",
+              "kind": "nightstand",
+              "x": 18,
+              "y": 128,
+              "w": 20,
+              "d": 16,
+              "h": 24,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "nightstand-2",
+              "kind": "nightstand",
+              "x": 106,
+              "y": 128,
+              "w": 20,
+              "d": 16,
+              "h": 24,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "dresser",
+              "kind": "dresser",
+              "x": 10,
+              "y": 0,
+              "w": 48,
+              "d": 18,
+              "h": 32,
+              "elevated": 0,
+              "note": ""
+            }
+          ]
+        },
+        {
+          "id": "bedroom-2",
+          "kind": "bedroom",
+          "name": "Bunk Room",
+          "width": 120,
+          "length": 132,
+          "ceiling": 96,
+          "openings": [
+            {
+              "kind": "door",
+              "wall": "near",
+              "offset": 80,
+              "width": 32,
+              "sill": 0,
+              "height": 80
+            },
+            {
+              "kind": "window",
+              "wall": "far",
+              "offset": 60,
+              "width": 36,
+              "sill": 30,
+              "height": 48
+            }
+          ],
+          "description": "A small bunk room about 10 ft by 11 ft with a twin-over-full bunk bed along the left wall and a compact dresser on the right wall.",
+          "furniture": [
+            {
+              "id": "bunk",
+              "kind": "bunk_bed",
+              "x": 0,
+              "y": 52,
+              "w": 58,
+              "d": 80,
+              "h": 68,
+              "elevated": 0,
+              "note": "",
+              "size": "twin-full"
+            },
+            {
+              "id": "dresser",
+              "kind": "dresser",
+              "x": 102,
+              "y": 60,
+              "w": 18,
+              "d": 48,
+              "h": 32,
+              "elevated": 0,
+              "note": ""
+            }
+          ]
+        },
+        {
+          "id": "loft",
+          "kind": "loft",
+          "name": "Sleeping Loft",
+          "width": 144,
+          "length": 168,
+          "ceiling": 96,
+          "openings": [
+            {
+              "kind": "opening",
+              "wall": "near",
+              "offset": 50,
+              "width": 40,
+              "sill": 0,
+              "height": 80
+            },
+            {
+              "kind": "window",
+              "wall": "far",
+              "offset": 52,
+              "width": 40,
+              "sill": 20,
+              "height": 40
+            }
+          ],
+          "description": "An open sleeping loft under the sloped A-frame ceiling, about 12 ft by 14 ft, with a queen bed against the left side and a twin daybed along the right side, triangular window at the far gable end.",
+          "furniture": [
+            {
+              "id": "bed",
+              "kind": "bed",
+              "x": 0,
+              "y": 82,
+              "w": 64,
+              "d": 86,
+              "h": 24,
+              "elevated": 0,
+              "note": "",
+              "size": "queen"
+            },
+            {
+              "id": "daybed",
+              "kind": "daybed",
+              "x": 102,
+              "y": 88,
+              "w": 42,
+              "d": 80,
+              "h": 30,
+              "elevated": 0,
+              "note": "",
+              "size": "twin"
+            }
+          ]
+        },
+        {
+          "id": "bath",
+          "kind": "bath",
+          "name": "Bathroom",
+          "width": 60,
+          "length": 96,
+          "ceiling": 96,
+          "openings": [
+            {
+              "kind": "door",
+              "wall": "near",
+              "offset": 30,
+              "width": 28,
+              "sill": 0,
+              "height": 80
+            }
+          ],
+          "description": "A compact bathroom with a vanity and mirror on one side, toilet beside it, and a tub-shower with curtain at the far end. White tile.",
+          "furniture": [
+            {
+              "id": "vanity",
+              "kind": "vanity",
+              "x": 0,
+              "y": 0,
+              "w": 36,
+              "d": 22,
+              "h": 34,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "toilet",
+              "kind": "toilet",
+              "x": 0,
+              "y": 30,
+              "w": 20,
+              "d": 28,
+              "h": 30,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "tub",
+              "kind": "tub",
+              "x": 0,
+              "y": 66,
+              "w": 60,
+              "d": 30,
+              "h": 20,
+              "elevated": 0,
+              "note": ""
+            }
+          ]
+        },
+        {
+          "id": "deck",
+          "kind": "outdoor",
+          "name": "Deck & Hot Tub",
+          "width": 120,
+          "length": 240,
+          "ceiling": 96,
+          "openings": [
+            {
+              "kind": "door",
+              "wall": "near",
+              "offset": 80,
+              "width": 36,
+              "sill": 0,
+              "height": 80
+            }
+          ],
+          "description": "A wooden deck about 10 ft by 20 ft overlooking the forest: two adirondack chairs around a fire pit near the door and a hot tub at the far end.",
+          "furniture": [
+            {
+              "id": "chair-1",
+              "kind": "outdoor_chair",
+              "x": 10,
+              "y": 20,
+              "w": 30,
+              "d": 34,
+              "h": 34,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "chair-2",
+              "kind": "outdoor_chair",
+              "x": 62,
+              "y": 20,
+              "w": 30,
+              "d": 34,
+              "h": 34,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "fire-pit",
+              "kind": "fire_pit",
+              "x": 36,
+              "y": 70,
+              "w": 36,
+              "d": 36,
+              "h": 20,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "hot-tub",
+              "kind": "hot_tub",
+              "x": 18,
+              "y": 150,
+              "w": 84,
+              "d": 84,
+              "h": 36,
+              "elevated": 0,
+              "note": ""
+            }
+          ],
+          "rug_zone": [
+            0,
+            10,
+            110,
+            110
+          ]
+        }
+      ]
+    }
+  ]
+}

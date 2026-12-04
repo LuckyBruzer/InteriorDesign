@@ -2,7 +2,8 @@
   "id": "coastal-calm",
   "name": "Coastal Calm",
   "tagline": "Salt air, linen and soft blues.",
-  "description": "Relaxed California-coastal calm: layered warm whites and sand, washed linen, natural fiber and weathered wood, with quiet notes of sea-glass blue. Effortless, airy and timeless rather than nautical-themed.",
+  "description": "Relaxed California-coastal calm: layered warm whites and sand, washed linen, natural fiber and weathered oak, with quiet notes of sea-glass blue. Effortless, airy and timeless rather than nautical-themed.",
+  "guest_appeal": "Beach and lake markets; couples and families who want a calm, elevated getaway. Light and bright photographs well in thumbnails.",
   "palette": [
     {
       "name": "Salt White",
@@ -38,13 +39,13 @@
   "materials": [
     "rattan",
     "jute",
-    "bleached oak",
+    "white oak",
     "washed linen",
     "ceramic",
     "seagrass"
   ],
   "textiles": [
-    "stonewashed linen",
+    "performance linen-look fabric",
     "waffle-weave cotton",
     "chunky knit",
     "gauze"
@@ -52,58 +53,74 @@
   "patterns": [
     "thin ticking stripe",
     "subtle chambray",
-    "solid textured weaves"
+    "textured solids"
+  ],
+  "sofa_options": [
+    "slipcovered ivory performance-linen sofa with deep seats",
+    "sand performance-fabric sofa with rounded track arms and white oak legs",
+    "oatmeal boucle-look performance sofa with a low back"
+  ],
+  "bed_options": [
+    "white oak bed with a woven cane headboard",
+    "upholstered natural linen panel bed with tall headboard",
+    "bleached wood four-poster bed frame"
   ],
   "bedding_options": [
-    "stonewashed white linen duvet with sand linen sheets and a chunky oatmeal knit throw",
-    "pale sea-glass blue gauze quilt over white percale with striped lumbar pillow",
-    "white matelass\u00e9 coverlet layered with a sand waffle blanket folded at the foot"
-  ],
-  "headboard_options": [
-    "upholstered natural linen panel headboard hung with removable strips",
-    "woven rattan headboard panel mounted with removable hooks",
-    "oversized arched painted-on-tape headboard shape in warm sand"
+    "stonewashed white linen duvet with sand sheets and an oatmeal knit throw",
+    "pale sea-glass blue gauze quilt over white percale with a striped lumbar pillow",
+    "white matelass\u00e9 coverlet layered with a sand waffle blanket"
   ],
   "focal_wall_options": [
-    "peel-and-stick grasscloth-look wallpaper in natural",
-    "soft white board-and-batten effect using removable peel-and-stick trim",
-    "peel-and-stick watercolor coastal stripe wallpaper in sea-glass blue"
+    "warm white vertical shiplap",
+    "natural grasscloth wallpaper",
+    "soft sea-glass blue limewash"
   ],
   "rug_options": [
-    "natural jute rug with cream fringe",
-    "cream and sand flatweave rug with thin stripe",
-    "washable low-pile vintage-style rug in faded blue and cream"
+    "natural jute rug with cream border",
+    "cream and sand flatweave with a thin stripe",
+    "faded blue and cream vintage-style washable rug"
   ],
   "lighting_options": [
-    "woven rattan plug-in pendant swagged from the ceiling",
-    "ceramic table lamp with linen shade",
-    "plug-in brass picture-light sconces"
+    "oversized woven rattan pendant",
+    "ceramic table lamps with linen shades",
+    "brass and linen drum chandelier"
   ],
   "art_options": [
-    "set of abstract coastal landscape prints in oak frames",
-    "oversized calm sea photography print",
-    "vintage botanical seaweed prints matted in white frames"
+    "large abstract coastal landscape in a white oak frame",
+    "calm ocean photography print",
+    "vintage botanical seaweed prints in white mats"
+  ],
+  "signature_options": [
+    "hanging rattan egg chair by the window",
+    "oversized round woven mirror above a console",
+    "wall of large coastal photography in white oak frames"
+  ],
+  "outdoor_options": [
+    "teak lounge set with white cushions and a natural umbrella",
+    "woven rope chairs and a round teak table",
+    "white Adirondack chairs with sea-glass blue pillows"
   ],
   "accent_decor": [
     "dried pampas in a ceramic vase",
     "coral-toned seashell dish",
-    "stack of linen-bound books",
+    "stack of coastal coffee-table books",
     "woven basket",
     "sea-glass blue vase"
   ],
-  "photography": "bright editorial interior photography, soft diffused natural daylight from the window, realistic materials and textures, styled but lived-in, shot for a design magazine",
+  "photography": "bright editorial interior photography for a luxury vacation rental listing, soft diffused natural daylight, realistic materials and textures, styled and inviting, shot for a design magazine",
   "avoid": [
     "people",
     "text",
     "watermark",
     "logo",
     "distorted furniture",
-    "extra beds",
-    "cluttered mess",
+    "cluttered",
     "fisheye distortion",
     "cartoon",
     "CGI look",
     "oversaturated",
+    "dorm",
+    "cheap furniture",
     "anchors",
     "nautical rope",
     "navy and red",
@@ -111,7 +128,6 @@
   ],
   "shopping_keywords": [
     "linen",
-    "natural",
     "coastal",
     "jute",
     "rattan",

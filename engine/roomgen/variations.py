@@ -1,6 +1,6 @@
 """Deterministic variant generation.
 
-A design is fully determined by (layout, arrangement, aesthetic, seed), so the same
+A design is fully determined by (property, arrangement, aesthetic, seed), so the same
 inputs always reproduce the same design, and the catalog can be regenerated or
 re-rendered at any time.
 """
@@ -8,34 +8,39 @@ from __future__ import annotations
 
 import random
 
-from .models import Aesthetic, Layout, VariantChoices
-from .layout_fit import occupants
+from .models import Aesthetic, Arrangement, Property, VariantChoices
+
+OPTION_FIELDS = ("sofa_options", "bed_options", "focal_wall_options", "rug_options", "lighting_options",
+                 "art_options", "signature_options", "outdoor_options")
 
 
-def choose(layout: Layout, arrangement_id: str, aesthetic: Aesthetic, seed: int) -> VariantChoices:
-    rng = random.Random(f"{layout.id}|{arrangement_id}|{aesthetic.id}|{seed}")
+def choose(prop: Property, arr: Arrangement, aesthetic: Aesthetic, seed: int) -> VariantChoices:
+    rng = random.Random(f"{prop.id}|{arr.id}|{aesthetic.id}|{seed}")
     accents = [s for s in aesthetic.palette if s.role in ("accent", "pop")] or aesthetic.palette
-    occs = occupants(layout)
-    # Roommates coordinate but don't match: consecutive, distinct bedding options
+    bedrooms = [r.id for r in arr.rooms if r.kind in ("bedroom", "loft")]
+    # Each bedroom gets a distinct but coordinated bedding look
     start = rng.randrange(len(aesthetic.bedding_options))
-    bedding = {o: aesthetic.bedding_options[(start + i) % len(aesthetic.bedding_options)] for i, o in enumerate(occs)}
+    bedding = {rid: aesthetic.bedding_options[(start + i) % len(aesthetic.bedding_options)] for i, rid in enumerate(bedrooms)}
+    pick = lambda field: rng.choice(getattr(aesthetic, field))
     return VariantChoices(
         seed=seed,
         accent=rng.choice(accents).name,
+        sofa=pick("sofa_options"),
+        bed_style=pick("bed_options"),
         bedding=bedding,
-        headboard=rng.choice(aesthetic.headboard_options),
-        focal_wall=rng.choice(aesthetic.focal_wall_options),
-        rug=rng.choice(aesthetic.rug_options),
-        lighting=rng.choice(aesthetic.lighting_options),
-        art=rng.choice(aesthetic.art_options),
+        focal_wall=pick("focal_wall_options"),
+        rug=pick("rug_options"),
+        lighting=pick("lighting_options"),
+        art=pick("art_options"),
+        signature=pick("signature_options"),
+        outdoor=pick("outdoor_options"),
         decor=rng.sample(aesthetic.accent_decor, k=min(3, len(aesthetic.accent_decor))),
     )
 
 
 def max_unique_variants(aesthetic: Aesthetic) -> int:
-    """Rough count of distinct combinations available for one layout/arrangement."""
-    n = 1
-    for opts in (aesthetic.bedding_options, aesthetic.headboard_options, aesthetic.focal_wall_options,
-                 aesthetic.rug_options, aesthetic.lighting_options, aesthetic.art_options):
-        n *= len(opts)
+    """Count of distinct option combinations for one property arrangement."""
+    n = len(aesthetic.bedding_options)
+    for f in OPTION_FIELDS:
+        n *= len(getattr(aesthetic, f))
     return n

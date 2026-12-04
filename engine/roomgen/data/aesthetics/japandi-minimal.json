@@ -3,6 +3,7 @@
   "name": "Japandi Minimal",
   "tagline": "Quiet, clean, intentional.",
   "description": "Japanese-Scandinavian calm: low visual clutter, pale woods, charcoal accents, washi and linen, clean lines and a few meaningful objects.",
+  "guest_appeal": "Urban and wellness-retreat markets; solo travelers, couples and business guests who value calm and cleanliness. Very easy to clean between turnovers.",
   "palette": [
     {
       "name": "Rice Paper",
@@ -52,58 +53,73 @@
     "fine grid",
     "sashiko stitch"
   ],
+  "sofa_options": [
+    "low-slung stone performance-linen sofa with ash frame",
+    "charcoal wool-look sofa with slim arms",
+    "modular low sofa in light gray"
+  ],
+  "bed_options": [
+    "low ash platform bed with slatted headboard",
+    "tatami-style low bed frame",
+    "floating walnut platform bed"
+  ],
   "bedding_options": [
     "stone linen duvet with charcoal flat sheet and moss throw",
-    "white cotton slub duvet with sashiko-stitched pillow",
-    "charcoal waffle blanket over pale gray linen sheets"
-  ],
-  "headboard_options": [
-    "slatted ash-wood-look peel-and-stick panel",
-    "low linen panel headboard",
-    "washi paper lantern pair as a headboard focal point"
+    "white cotton slub duvet with a sashiko pillow",
+    "charcoal waffle blanket over pale gray linen"
   ],
   "focal_wall_options": [
-    "peel-and-stick wood slat wallpaper",
-    "removable soft stone limewash wallpaper",
-    "single large washi-style fabric wall hanging"
+    "vertical ash wood slat wall",
+    "soft stone limewash",
+    "shoji-style screen panels"
   ],
   "rug_options": [
     "low-pile charcoal and stone grid rug",
-    "natural wool-look flatweave",
-    "tatami-style woven mat rug"
+    "natural wool flatweave",
+    "woven tatami-style rug"
   ],
   "lighting_options": [
-    "akari-style paper floor lamp",
-    "black steel minimal desk lamp",
-    "plug-in paper globe pendant"
+    "paper floor lantern",
+    "black steel minimal pendant",
+    "paper globe pendant cluster"
   ],
   "art_options": [
     "single large ink brush print",
     "minimal landscape photography",
     "framed pressed botanical"
   ],
+  "signature_options": [
+    "indoor olive tree beside a low reading bench",
+    "tea nook with floor cushions and low table",
+    "sculptural paper light installation"
+  ],
+  "outdoor_options": [
+    "low teak bench and planters with grasses",
+    "black steel lounge chairs with stone cushions",
+    "zen gravel corner with bamboo and stone lanterns"
+  ],
   "accent_decor": [
-    "bonsai or small olive tree",
+    "bonsai",
     "stoneware tea set",
     "stack of three books",
     "incense holder"
   ],
-  "photography": "bright editorial interior photography, soft diffused natural daylight from the window, realistic materials and textures, styled but lived-in, shot for a design magazine",
+  "photography": "bright editorial interior photography for a luxury vacation rental listing, soft diffused natural daylight, realistic materials and textures, styled and inviting, shot for a design magazine",
   "avoid": [
     "people",
     "text",
     "watermark",
     "logo",
     "distorted furniture",
-    "extra beds",
-    "cluttered mess",
+    "cluttered",
     "fisheye distortion",
     "cartoon",
     "CGI look",
     "oversaturated",
+    "dorm",
+    "cheap furniture",
     "clutter",
-    "bright colors",
-    "patterns overload"
+    "bright colors"
   ],
   "shopping_keywords": [
     "japandi",

@@ -10,7 +10,7 @@ import json
 from collections import defaultdict
 from pathlib import Path
 
-from . import loader
+from . import loader, prompt_builder
 from .models import Design
 
 CSS = """
@@ -33,7 +33,9 @@ table{width:100%;border-collapse:collapse;font-size:.9rem}td,th{padding:10px 8px
  text-align:left;vertical-align:top}th{font-weight:500;color:var(--drift);text-transform:uppercase;letter-spacing:.1em;font-size:.72rem}
 .swatches{display:flex;gap:6px;margin:12px 0}.swatches span{width:28px;height:28px;border-radius:50%;border:1px solid var(--sand)}
 details{margin:12px 0}summary{cursor:pointer;color:var(--drift)}pre{white-space:pre-wrap;background:var(--linen);padding:16px;font-size:.82rem}
-.plan{max-width:420px}
+.plan{width:100%;max-width:1100px}
+.total{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.6rem}
+td.room{background:var(--linen)}
 """
 HEAD = ('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
         '<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">'
@@ -42,7 +44,7 @@ HEAD = ('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="
 
 def _thumb(design_dir: str, renders: dict) -> str:
     if renders:
-        first = renders.get("hero") or next(iter(renders.values()))
+        first = renders.get(prompt_builder.HERO) or next(iter(renders.values()))
         return f'<img src="{design_dir}/{first}" alt="" loading="lazy">'
     return f'<img src="{design_dir}/floorplan.svg" alt="floor plan" loading="lazy" style="object-fit:contain">'
 
@@ -50,25 +52,26 @@ def _thumb(design_dir: str, renders: dict) -> str:
 def build(out: Path) -> Path:
     cat = json.loads((out / "catalog.json").read_text())
     aes = loader.aesthetics()
-    lays = loader.layouts()
+    props = loader.properties()
     cards = []
     for did, c in cat.items():
         ddir = f"designs/{did}"
+        p = props[c["property"]]
         cards.append(
-            f'<a class="card" data-a="{c["aesthetic"]}" data-l="{c["layout"]}" href="{ddir}/index.html" style="text-decoration:none">'
-            f'{_thumb(ddir, c["renders"])}<div class="eyebrow">{html.escape(lays[c["layout"]].name)}</div>'
-            f'<h3>{html.escape(c["name"])}</h3><div class="meta">Shop the look · ${int(c["total"][0] // lays[c["layout"]].occupants)}–${int(c["total"][1] // lays[c["layout"]].occupants)} per person ({c["tier"]})</div></a>')
+            f'<a class="card" data-a="{c["aesthetic"]}" data-l="{c["property"]}" href="{ddir}/index.html" style="text-decoration:none">'
+            f'{_thumb(ddir, c["renders"])}<div class="eyebrow">{html.escape(p.name)} · sleeps {c["sleeps"]}</div>'
+            f'<h3>{html.escape(c["name"])}</h3><div class="meta">Furnish it all · ${c["total"][0]:,.0f}–${c["total"][1]:,.0f} ({c["tier"]})</div></a>')
         _design_page(out / "designs" / did)
     btn = lambda key, val, label: f'<button data-k="{key}" data-v="{val}">{html.escape(label)}</button>'
     filters = ('<div class="filters">' + btn("a", "", "All looks") +
                "".join(btn("a", k, v.name) for k, v in aes.items() if any(c["aesthetic"] == k for c in cat.values())) +
-               "</div><div class=\"filters\">" + btn("l", "", "All rooms") +
-               "".join(btn("l", k, v.name) for k, v in lays.items() if any(c["layout"] == k for c in cat.values())) + "</div>")
+               "</div><div class=\"filters\">" + btn("l", "", "All properties") +
+               "".join(btn("l", k, v.name) for k, v in props.items() if any(c["property"] == k for c in cat.values())) + "</div>")
     js = """<script>const f={a:'',l:''};document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{
 f[b.dataset.k]=b.dataset.v;document.querySelectorAll(`.filters button[data-k=${b.dataset.k}]`).forEach(x=>x.classList.toggle('on',x===b));
 document.querySelectorAll('.card').forEach(c=>c.style.display=(!f.a||c.dataset.a===f.a)&&(!f.l||c.dataset.l===f.l)?'':'none')});</script>"""
-    page = (HEAD.replace("%TITLE%", "Dorm Design Lookbook") +
-            f'<div class="eyebrow">Internal lookbook · {len(cat)} designs</div><h1>Designer dorms, already sized for yours.</h1>'
+    page = (HEAD.replace("%TITLE%", "STR Design Lookbook") +
+            f'<div class="eyebrow">Internal lookbook · {len(cat)} designs</div><h1>Designed to book. Ready to furnish.</h1>'
             f'{filters}<div class="grid">{"".join(cards)}</div></div>{js}</body></html>')
     idx = out / "index.html"
     idx.write_text(page)
@@ -78,29 +81,36 @@ document.querySelectorAll('.card').forEach(c=>c.style.display=(!f.a||c.dataset.a
 def _design_page(d: Path):
     design = Design.model_validate_json((d / "design.json").read_text())
     a = loader.get_aesthetic(design.aesthetic_id)
-    layout = loader.get_layout(design.layout_id)
-    gallery = "".join(f'<img src="{f}" alt="{html.escape(c)}">' for c, f in design.renders.items())
+    prop = loader.get_property(design.property_id)
+    arr = prop.arrangement(design.arrangement_id)
+    gallery = "".join(f'<img src="{f}" alt="{html.escape(s)}" title="{html.escape(s)}">' for s, f in design.renders.items())
     sw = "".join(f'<span title="{html.escape(s.name)}" style="background:{s.hex}"></span>' for s in a.palette)
-    by_zone = defaultdict(list)
+    by_room = defaultdict(list)
     for i in design.shopping_list:
-        by_zone[i.zone].append(i)
+        by_room[i.room].append(i)
     rows = ""
-    for zone, items in by_zone.items():
-        rows += f'<tr><th colspan="4">{zone}</th></tr>'
+    for room, items in by_room.items():
+        sub = sum(i.price_range[0] * i.qty for i in items), sum(i.price_range[1] * i.qty for i in items)
+        rows += f'<tr><td class="room" colspan="4"><b>{html.escape(room)}</b> <span class="meta">${sub[0]:,.0f}–${sub[1]:,.0f}</span></td></tr>'
         for i in items:
             links = " · ".join(f'<a href="{html.escape(u)}" target="_blank" rel="sponsored noopener">{r}</a>' for r, u in i.links.items())
-            who = f" ({i.occupant})" if i.occupant and layout.occupants > 1 else ""
-            rows += (f"<tr><td><b>{html.escape(i.name)}</b>{who}<br><span class='meta'>{html.escape(i.style_direction)}</span></td>"
-                     f"<td>{html.escape(i.spec)}</td><td>${i.price_range[0]:.0f}–${i.price_range[1]:.0f}{' ×' + str(i.qty) if i.qty > 1 else ''}</td><td>{links}</td></tr>")
-    prompts = "".join(f"<details><summary>{c} prompt</summary><pre>{html.escape(p)}</pre></details>" for c, p in design.prompts.items())
+            note = f"<br><span class='meta'>{html.escape(i.rules[0])}</span>" if i.rules else ""
+            rows += (f"<tr><td><b>{html.escape(i.name)}</b>{' ×' + str(i.qty) if i.qty > 1 else ''}<br>"
+                     f"<span class='meta'>{html.escape(i.style_direction)}</span>{note}</td>"
+                     f"<td>{html.escape(i.spec)}</td><td>${i.price_range[0]:,.0f}–${i.price_range[1]:,.0f}</td><td>{links}</td></tr>")
+    prompts = "".join(f"<details><summary>{s}</summary><pre>{html.escape(p)}</pre></details>" for s, p in design.prompts.items())
+    t = design.estimated_total
     page = (HEAD.replace("%TITLE%", html.escape(design.name)) +
             f'<a class="eyebrow" href="../../index.html">← All designs</a>'
-            f'<div class="eyebrow" style="margin-top:24px">{html.escape(layout.name)} · {html.escape(design.arrangement_id)} · {design.fit["room_ft"][0]}′ × {design.fit["room_ft"][1]}′</div>'
-            f'<h1>{html.escape(design.name)}</h1><p>{html.escape(a.tagline)} {html.escape(a.description)}</p><div class="swatches">{sw}</div>'
+            f'<div class="eyebrow" style="margin-top:24px">{html.escape(prop.name)} · {html.escape(arr.name)} · '
+            f'{prop.bedrooms or "Studio"}{" BR" if prop.bedrooms else ""} · {prop.baths:g} BA · sleeps {design.sleeps} · ~{prop.sqft:,} sq ft</div>'
+            f'<h1>{html.escape(design.name)}</h1><p>{html.escape(a.tagline)} {html.escape(a.description)}</p>'
+            f'<p class="meta">Books best with: {html.escape(a.guest_appeal)}</p><div class="swatches">{sw}</div>'
             f'<div class="gallery">{gallery}</div>'
             f'<h2 style="margin-top:40px">The plan</h2><object class="plan" data="floorplan.svg" type="image/svg+xml"></object>'
-            f'<p class="meta">Fits {html.escape(layout.covers)}. Rug: {design.fit["rug"]["size"]} ft.</p>'
-            f'<h2 style="margin-top:40px">Shop the room</h2><p class="meta">Estimated total ${design.estimated_total[0]:.0f}–${design.estimated_total[1]:.0f} ({design.tier} tier). '
-            f'We may earn a commission from these links.</p><table>{rows}</table>'
-            f'<h2 style="margin-top:40px">Render prompts</h2>{prompts}</div></body></html>')
+            f'<p class="meta">Fits {html.escape(prop.covers)}. Markets: {html.escape(prop.markets)}.</p>'
+            f'<h2 style="margin-top:40px">Shop the property</h2><p class="total">${t[0]:,.0f}–${t[1]:,.0f}</p>'
+            f'<p class="meta">Everything needed to launch ({design.tier} tier): furniture, bedding with spares for turnovers, '
+            f'kitchen, bath, safety and tech. We may earn a commission from these links.</p><table>{rows}</table>'
+            f'<h2 style="margin-top:40px">Listing shot prompts</h2>{prompts}</div></body></html>')
     (d / "index.html").write_text(page)

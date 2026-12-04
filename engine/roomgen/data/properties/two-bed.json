@@ -1,0 +1,1079 @@
+{
+  "id": "two-bed",
+  "name": "Two-Bedroom Condo",
+  "kind": "condo",
+  "bedrooms": 2,
+  "baths": 2,
+  "sqft": 1095,
+  "covers": "2BR/2BA condos and townhomes 950-1,250 sq ft",
+  "markets": "Second most common city STR (about 20-25% of listings); families and friend groups",
+  "finishes": "white walls, light oak-look luxury vinyl plank floors, white shaker kitchen cabinets, quartz counters, recessed ceiling lights, 8 ft ceilings, large windows",
+  "arrangements": [
+    {
+      "id": "standard",
+      "name": "King + Queen + Sleeper",
+      "sleeps": 6,
+      "description": "King primary, queen guest room, sleeper sofa.",
+      "rooms": [
+        {
+          "id": "living",
+          "kind": "living",
+          "name": "Living Room",
+          "width": 180,
+          "length": 192,
+          "ceiling": 96,
+          "openings": [
+            {
+              "kind": "opening",
+              "wall": "near",
+              "offset": 100,
+              "width": 72,
+              "sill": 0,
+              "height": 80
+            },
+            {
+              "kind": "window",
+              "wall": "far",
+              "offset": 50,
+              "width": 80,
+              "sill": 20,
+              "height": 64
+            }
+          ],
+          "description": "A bright living room about 15 ft wide and 16 ft long with a wide window on the far wall. A sleeper sofa sits against the left wall facing a TV on a media console on the right wall. A coffee table sits in front of the sofa with an accent chair at each end, forming a conversation group.",
+          "furniture": [
+            {
+              "id": "sofa",
+              "kind": "sleeper_sofa",
+              "x": 0,
+              "y": 53,
+              "w": 40,
+              "d": 86,
+              "h": 34,
+              "elevated": 0,
+              "note": "",
+              "size": "queen"
+            },
+            {
+              "id": "coffee-table",
+              "kind": "coffee_table",
+              "x": 62,
+              "y": 72,
+              "w": 24,
+              "d": 48,
+              "h": 17,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "chair-1",
+              "kind": "accent_chair",
+              "x": 60,
+              "y": 10,
+              "w": 34,
+              "d": 32,
+              "h": 32,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "chair-2",
+              "kind": "accent_chair",
+              "x": 60,
+              "y": 150,
+              "w": 34,
+              "d": 32,
+              "h": 32,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "console",
+              "kind": "media_console",
+              "x": 162,
+              "y": 63,
+              "w": 18,
+              "d": 66,
+              "h": 24,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "tv",
+              "kind": "tv",
+              "x": 176,
+              "y": 67,
+              "w": 4,
+              "d": 57,
+              "h": 33,
+              "elevated": 40,
+              "note": "65in wall-mounted"
+            }
+          ],
+          "rug_zone": [
+            18,
+            22,
+            132,
+            150
+          ]
+        },
+        {
+          "id": "kitchen",
+          "kind": "kitchen",
+          "name": "Kitchen & Dining",
+          "width": 144,
+          "length": 180,
+          "ceiling": 96,
+          "openings": [
+            {
+              "kind": "opening",
+              "wall": "left",
+              "offset": 40,
+              "width": 72,
+              "sill": 0,
+              "height": 80
+            },
+            {
+              "kind": "window",
+              "wall": "far",
+              "offset": 40,
+              "width": 64,
+              "sill": 36,
+              "height": 48
+            }
+          ],
+          "description": "An open kitchen with white shaker cabinets along the near wall and a quartz island with three counter stools, then a dining table for six under a statement pendant at the far end by the window.",
+          "furniture": [
+            {
+              "id": "counter",
+              "kind": "counter",
+              "x": 0,
+              "y": 0,
+              "w": 144,
+              "d": 26,
+              "h": 36,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "island",
+              "kind": "island",
+              "x": 36,
+              "y": 44,
+              "w": 72,
+              "d": 36,
+              "h": 36,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "stool-1",
+              "kind": "bar_stool",
+              "x": 40,
+              "y": 82,
+              "w": 16,
+              "d": 16,
+              "h": 26,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "stool-2",
+              "kind": "bar_stool",
+              "x": 64,
+              "y": 82,
+              "w": 16,
+              "d": 16,
+              "h": 26,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "stool-3",
+              "kind": "bar_stool",
+              "x": 88,
+              "y": 82,
+              "w": 16,
+              "d": 16,
+              "h": 26,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "table",
+              "kind": "dining_table",
+              "x": 36,
+              "y": 122,
+              "w": 72,
+              "d": 36,
+              "h": 30,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "chair-1",
+              "kind": "dining_chair",
+              "x": 40,
+              "y": 100,
+              "w": 20,
+              "d": 20,
+              "h": 32,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "chair-2",
+              "kind": "dining_chair",
+              "x": 62,
+              "y": 100,
+              "w": 20,
+              "d": 20,
+              "h": 32,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "chair-3",
+              "kind": "dining_chair",
+              "x": 84,
+              "y": 100,
+              "w": 20,
+              "d": 20,
+              "h": 32,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "chair-4",
+              "kind": "dining_chair",
+              "x": 40,
+              "y": 160,
+              "w": 20,
+              "d": 20,
+              "h": 32,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "chair-5",
+              "kind": "dining_chair",
+              "x": 62,
+              "y": 160,
+              "w": 20,
+              "d": 20,
+              "h": 32,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "chair-6",
+              "kind": "dining_chair",
+              "x": 84,
+              "y": 160,
+              "w": 20,
+              "d": 20,
+              "h": 32,
+              "elevated": 0,
+              "note": ""
+            }
+          ]
+        },
+        {
+          "id": "primary",
+          "kind": "bedroom",
+          "name": "Primary Bedroom",
+          "width": 156,
+          "length": 168,
+          "ceiling": 96,
+          "openings": [
+            {
+              "kind": "door",
+              "wall": "near",
+              "offset": 110,
+              "width": 32,
+              "sill": 0,
+              "height": 80
+            },
+            {
+              "kind": "window",
+              "wall": "right",
+              "offset": 60,
+              "width": 60,
+              "sill": 30,
+              "height": 56
+            }
+          ],
+          "description": "A primary bedroom about 13 ft by 14 ft. A king bed has its headboard centered on the far wall between two nightstands, with a window above one side. An upholstered bench sits at the foot of the bed and a long dresser stands on the near wall left of the door.",
+          "furniture": [
+            {
+              "id": "bed",
+              "kind": "bed",
+              "x": 38,
+              "y": 82,
+              "w": 80,
+              "d": 86,
+              "h": 26,
+              "elevated": 0,
+              "note": "",
+              "size": "king"
+            },
+            {
+              "id": "nightstand-1",
+              "kind": "nightstand",
+              "x": 14,
+              "y": 152,
+              "w": 22,
+              "d": 16,
+              "h": 24,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "nightstand-2",
+              "kind": "nightstand",
+              "x": 120,
+              "y": 152,
+              "w": 22,
+              "d": 16,
+              "h": 24,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "bench",
+              "kind": "bed_bench",
+              "x": 54,
+              "y": 60,
+              "w": 48,
+              "d": 16,
+              "h": 18,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "dresser",
+              "kind": "dresser",
+              "x": 10,
+              "y": 0,
+              "w": 60,
+              "d": 18,
+              "h": 32,
+              "elevated": 0,
+              "note": ""
+            }
+          ]
+        },
+        {
+          "id": "guest",
+          "kind": "bedroom",
+          "name": "Guest Bedroom",
+          "width": 132,
+          "length": 144,
+          "ceiling": 96,
+          "openings": [
+            {
+              "kind": "door",
+              "wall": "near",
+              "offset": 90,
+              "width": 32,
+              "sill": 0,
+              "height": 80
+            },
+            {
+              "kind": "window",
+              "wall": "right",
+              "offset": 50,
+              "width": 48,
+              "sill": 30,
+              "height": 56
+            }
+          ],
+          "description": "A guest bedroom about 11 ft by 12 ft with a queen bed centered on the far wall between two small nightstands, a compact dresser on the near wall and a window on the right wall.",
+          "furniture": [
+            {
+              "id": "bed",
+              "kind": "bed",
+              "x": 34,
+              "y": 58,
+              "w": 64,
+              "d": 86,
+              "h": 26,
+              "elevated": 0,
+              "note": "",
+              "size": "queen"
+            },
+            {
+              "id": "nightstand-1",
+              "kind": "nightstand",
+              "x": 12,
+              "y": 128,
+              "w": 20,
+              "d": 16,
+              "h": 24,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "nightstand-2",
+              "kind": "nightstand",
+              "x": 100,
+              "y": 128,
+              "w": 20,
+              "d": 16,
+              "h": 24,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "dresser",
+              "kind": "dresser",
+              "x": 6,
+              "y": 0,
+              "w": 48,
+              "d": 18,
+              "h": 32,
+              "elevated": 0,
+              "note": ""
+            }
+          ]
+        },
+        {
+          "id": "bath-1",
+          "kind": "bath",
+          "name": "Primary Bath",
+          "width": 96,
+          "length": 108,
+          "ceiling": 96,
+          "openings": [
+            {
+              "kind": "door",
+              "wall": "near",
+              "offset": 66,
+              "width": 28,
+              "sill": 0,
+              "height": 80
+            }
+          ],
+          "description": "A compact bathroom with a vanity and mirror on one side, toilet beside it, and a glass walk-in shower at the far end. White tile.",
+          "furniture": [
+            {
+              "id": "vanity",
+              "kind": "vanity",
+              "x": 0,
+              "y": 0,
+              "w": 36,
+              "d": 22,
+              "h": 34,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "toilet",
+              "kind": "toilet",
+              "x": 0,
+              "y": 30,
+              "w": 20,
+              "d": 28,
+              "h": 30,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "shower",
+              "kind": "shower",
+              "x": 54,
+              "y": 66,
+              "w": 42,
+              "d": 42,
+              "h": 80,
+              "elevated": 0,
+              "note": ""
+            }
+          ]
+        },
+        {
+          "id": "bath-2",
+          "kind": "bath",
+          "name": "Hall Bath",
+          "width": 60,
+          "length": 96,
+          "ceiling": 96,
+          "openings": [
+            {
+              "kind": "door",
+              "wall": "near",
+              "offset": 30,
+              "width": 28,
+              "sill": 0,
+              "height": 80
+            }
+          ],
+          "description": "A compact bathroom with a vanity and mirror on one side, toilet beside it, and a tub-shower with curtain at the far end. White tile.",
+          "furniture": [
+            {
+              "id": "vanity",
+              "kind": "vanity",
+              "x": 0,
+              "y": 0,
+              "w": 36,
+              "d": 22,
+              "h": 34,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "toilet",
+              "kind": "toilet",
+              "x": 0,
+              "y": 30,
+              "w": 20,
+              "d": 28,
+              "h": 30,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "tub",
+              "kind": "tub",
+              "x": 0,
+              "y": 66,
+              "w": 60,
+              "d": 30,
+              "h": 20,
+              "elevated": 0,
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "max-sleeps",
+      "name": "King + Bunk Room + Sleeper",
+      "sleeps": 8,
+      "description": "Guest room becomes a bunk room for families.",
+      "rooms": [
+        {
+          "id": "living",
+          "kind": "living",
+          "name": "Living Room",
+          "width": 180,
+          "length": 192,
+          "ceiling": 96,
+          "openings": [
+            {
+              "kind": "opening",
+              "wall": "near",
+              "offset": 100,
+              "width": 72,
+              "sill": 0,
+              "height": 80
+            },
+            {
+              "kind": "window",
+              "wall": "far",
+              "offset": 50,
+              "width": 80,
+              "sill": 20,
+              "height": 64
+            }
+          ],
+          "description": "A bright living room about 15 ft wide and 16 ft long with a wide window on the far wall. A sleeper sofa sits against the left wall facing a TV on a media console on the right wall. A coffee table sits in front of the sofa with an accent chair at each end, forming a conversation group.",
+          "furniture": [
+            {
+              "id": "sofa",
+              "kind": "sleeper_sofa",
+              "x": 0,
+              "y": 53,
+              "w": 40,
+              "d": 86,
+              "h": 34,
+              "elevated": 0,
+              "note": "",
+              "size": "queen"
+            },
+            {
+              "id": "coffee-table",
+              "kind": "coffee_table",
+              "x": 62,
+              "y": 72,
+              "w": 24,
+              "d": 48,
+              "h": 17,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "chair-1",
+              "kind": "accent_chair",
+              "x": 60,
+              "y": 10,
+              "w": 34,
+              "d": 32,
+              "h": 32,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "chair-2",
+              "kind": "accent_chair",
+              "x": 60,
+              "y": 150,
+              "w": 34,
+              "d": 32,
+              "h": 32,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "console",
+              "kind": "media_console",
+              "x": 162,
+              "y": 63,
+              "w": 18,
+              "d": 66,
+              "h": 24,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "tv",
+              "kind": "tv",
+              "x": 176,
+              "y": 67,
+              "w": 4,
+              "d": 57,
+              "h": 33,
+              "elevated": 40,
+              "note": "65in wall-mounted"
+            }
+          ],
+          "rug_zone": [
+            18,
+            22,
+            132,
+            150
+          ]
+        },
+        {
+          "id": "kitchen",
+          "kind": "kitchen",
+          "name": "Kitchen & Dining",
+          "width": 144,
+          "length": 180,
+          "ceiling": 96,
+          "openings": [
+            {
+              "kind": "opening",
+              "wall": "left",
+              "offset": 40,
+              "width": 72,
+              "sill": 0,
+              "height": 80
+            },
+            {
+              "kind": "window",
+              "wall": "far",
+              "offset": 40,
+              "width": 64,
+              "sill": 36,
+              "height": 48
+            }
+          ],
+          "description": "An open kitchen with white shaker cabinets along the near wall and a quartz island with three counter stools, then a dining table for six under a statement pendant at the far end by the window.",
+          "furniture": [
+            {
+              "id": "counter",
+              "kind": "counter",
+              "x": 0,
+              "y": 0,
+              "w": 144,
+              "d": 26,
+              "h": 36,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "island",
+              "kind": "island",
+              "x": 36,
+              "y": 44,
+              "w": 72,
+              "d": 36,
+              "h": 36,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "stool-1",
+              "kind": "bar_stool",
+              "x": 40,
+              "y": 82,
+              "w": 16,
+              "d": 16,
+              "h": 26,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "stool-2",
+              "kind": "bar_stool",
+              "x": 64,
+              "y": 82,
+              "w": 16,
+              "d": 16,
+              "h": 26,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "stool-3",
+              "kind": "bar_stool",
+              "x": 88,
+              "y": 82,
+              "w": 16,
+              "d": 16,
+              "h": 26,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "table",
+              "kind": "dining_table",
+              "x": 36,
+              "y": 122,
+              "w": 72,
+              "d": 36,
+              "h": 30,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "chair-1",
+              "kind": "dining_chair",
+              "x": 40,
+              "y": 100,
+              "w": 20,
+              "d": 20,
+              "h": 32,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "chair-2",
+              "kind": "dining_chair",
+              "x": 62,
+              "y": 100,
+              "w": 20,
+              "d": 20,
+              "h": 32,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "chair-3",
+              "kind": "dining_chair",
+              "x": 84,
+              "y": 100,
+              "w": 20,
+              "d": 20,
+              "h": 32,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "chair-4",
+              "kind": "dining_chair",
+              "x": 40,
+              "y": 160,
+              "w": 20,
+              "d": 20,
+              "h": 32,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "chair-5",
+              "kind": "dining_chair",
+              "x": 62,
+              "y": 160,
+              "w": 20,
+              "d": 20,
+              "h": 32,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "chair-6",
+              "kind": "dining_chair",
+              "x": 84,
+              "y": 160,
+              "w": 20,
+              "d": 20,
+              "h": 32,
+              "elevated": 0,
+              "note": ""
+            }
+          ]
+        },
+        {
+          "id": "primary",
+          "kind": "bedroom",
+          "name": "Primary Bedroom",
+          "width": 156,
+          "length": 168,
+          "ceiling": 96,
+          "openings": [
+            {
+              "kind": "door",
+              "wall": "near",
+              "offset": 110,
+              "width": 32,
+              "sill": 0,
+              "height": 80
+            },
+            {
+              "kind": "window",
+              "wall": "right",
+              "offset": 60,
+              "width": 60,
+              "sill": 30,
+              "height": 56
+            }
+          ],
+          "description": "A primary bedroom about 13 ft by 14 ft. A king bed has its headboard centered on the far wall between two nightstands, with a window above one side. An upholstered bench sits at the foot of the bed and a long dresser stands on the near wall left of the door.",
+          "furniture": [
+            {
+              "id": "bed",
+              "kind": "bed",
+              "x": 38,
+              "y": 82,
+              "w": 80,
+              "d": 86,
+              "h": 26,
+              "elevated": 0,
+              "note": "",
+              "size": "king"
+            },
+            {
+              "id": "nightstand-1",
+              "kind": "nightstand",
+              "x": 14,
+              "y": 152,
+              "w": 22,
+              "d": 16,
+              "h": 24,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "nightstand-2",
+              "kind": "nightstand",
+              "x": 120,
+              "y": 152,
+              "w": 22,
+              "d": 16,
+              "h": 24,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "bench",
+              "kind": "bed_bench",
+              "x": 54,
+              "y": 60,
+              "w": 48,
+              "d": 16,
+              "h": 18,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "dresser",
+              "kind": "dresser",
+              "x": 10,
+              "y": 0,
+              "w": 60,
+              "d": 18,
+              "h": 32,
+              "elevated": 0,
+              "note": ""
+            }
+          ]
+        },
+        {
+          "id": "guest",
+          "kind": "bedroom",
+          "name": "Bunk Room",
+          "width": 132,
+          "length": 144,
+          "ceiling": 96,
+          "openings": [
+            {
+              "kind": "door",
+              "wall": "near",
+              "offset": 90,
+              "width": 32,
+              "sill": 0,
+              "height": 80
+            },
+            {
+              "kind": "window",
+              "wall": "right",
+              "offset": 50,
+              "width": 48,
+              "sill": 30,
+              "height": 56
+            }
+          ],
+          "description": "A playful bunk room about 11 ft by 12 ft: a twin-over-full bunk bed runs along the left wall and a twin daybed along the right wall, each with its own reading light. Window on the right wall, compact dresser on the near wall.",
+          "furniture": [
+            {
+              "id": "bunk",
+              "kind": "bunk_bed",
+              "x": 0,
+              "y": 60,
+              "w": 58,
+              "d": 80,
+              "h": 68,
+              "elevated": 0,
+              "note": "",
+              "size": "twin-full"
+            },
+            {
+              "id": "daybed",
+              "kind": "daybed",
+              "x": 90,
+              "y": 60,
+              "w": 42,
+              "d": 80,
+              "h": 34,
+              "elevated": 0,
+              "note": "",
+              "size": "twin"
+            },
+            {
+              "id": "dresser",
+              "kind": "dresser",
+              "x": 6,
+              "y": 0,
+              "w": 48,
+              "d": 18,
+              "h": 32,
+              "elevated": 0,
+              "note": ""
+            }
+          ]
+        },
+        {
+          "id": "bath-1",
+          "kind": "bath",
+          "name": "Primary Bath",
+          "width": 96,
+          "length": 108,
+          "ceiling": 96,
+          "openings": [
+            {
+              "kind": "door",
+              "wall": "near",
+              "offset": 66,
+              "width": 28,
+              "sill": 0,
+              "height": 80
+            }
+          ],
+          "description": "A compact bathroom with a vanity and mirror on one side, toilet beside it, and a glass walk-in shower at the far end. White tile.",
+          "furniture": [
+            {
+              "id": "vanity",
+              "kind": "vanity",
+              "x": 0,
+              "y": 0,
+              "w": 36,
+              "d": 22,
+              "h": 34,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "toilet",
+              "kind": "toilet",
+              "x": 0,
+              "y": 30,
+              "w": 20,
+              "d": 28,
+              "h": 30,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "shower",
+              "kind": "shower",
+              "x": 54,
+              "y": 66,
+              "w": 42,
+              "d": 42,
+              "h": 80,
+              "elevated": 0,
+              "note": ""
+            }
+          ]
+        },
+        {
+          "id": "bath-2",
+          "kind": "bath",
+          "name": "Hall Bath",
+          "width": 60,
+          "length": 96,
+          "ceiling": 96,
+          "openings": [
+            {
+              "kind": "door",
+              "wall": "near",
+              "offset": 30,
+              "width": 28,
+              "sill": 0,
+              "height": 80
+            }
+          ],
+          "description": "A compact bathroom with a vanity and mirror on one side, toilet beside it, and a tub-shower with curtain at the far end. White tile.",
+          "furniture": [
+            {
+              "id": "vanity",
+              "kind": "vanity",
+              "x": 0,
+              "y": 0,
+              "w": 36,
+              "d": 22,
+              "h": 34,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "toilet",
+              "kind": "toilet",
+              "x": 0,
+              "y": 30,
+              "w": 20,
+              "d": 28,
+              "h": 30,
+              "elevated": 0,
+              "note": ""
+            },
+            {
+              "id": "tub",
+              "kind": "tub",
+              "x": 0,
+              "y": 66,
+              "w": 60,
+              "d": 30,
+              "h": 20,
+              "elevated": 0,
+              "note": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

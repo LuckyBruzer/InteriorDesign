@@ -1,0 +1,21 @@
+metric,market,value,source
+one_bedroom_share_of_active_listings,Boston,~67%,https://www.airdna.co/vacation-rental-data/app/us/massachusetts/boston/supply
+one_bedroom_share_of_active_listings,Washington DC,55.4%,https://www.airdna.co/vacation-rental-data/app/us/district-of-columbia/washington/supply
+two_bedroom_share_of_active_listings,Washington DC,25.3%,https://www.airdna.co/vacation-rental-data/app/us/district-of-columbia/washington/supply
+one_bedroom_share_of_active_listings,Los Angeles,60.5%,https://www.airdna.co/vacation-rental-data/app/us/california/los-angeles/supply
+two_bedroom_share_of_active_listings,Los Angeles,20.7%,https://www.airdna.co/vacation-rental-data/app/us/california/los-angeles/supply
+one_bedroom_share_of_active_listings,Miami,57.7%,https://www.airdna.co/vacation-rental-data/app/us/florida/miami/supply
+two_bedroom_share_of_active_listings,Miami,21.4%,https://www.airdna.co/vacation-rental-data/app/us/florida/miami/supply
+one_bedroom_share_of_active_listings,Atlanta,50.3%,https://www.airdna.co/vacation-rental-data/app/us/georgia/atlanta/supply
+two_bedroom_share_of_active_listings,Atlanta,21.6%,https://www.airdna.co/vacation-rental-data/app/us/georgia/atlanta/supply
+one_bedroom_share_of_active_listings,Mesa AZ,31%,https://www.airdna.co/vacation-rental-data/app/us/arizona/mesa/supply
+three_bedroom_share_of_active_listings,San Bernardino,31% (top type),https://www.airdna.co/vacation-rental-data/app/py/default/san-bernardino/supply
+three_bedroom_share_of_active_listings,Are (ski resort),35.3% (top type),https://www.airdna.co/vacation-rental-data/app/se/default/are/supply
+entire_place_share_of_listings,US,89%,https://www.airdna.co/blog/how-to-identify-the-best-type-of-property-for-airbnb
+avg_studio_sqft,US,460,https://www.rentcafe.com/blog/rental-market/market-snapshots/national-average-apartment-size/
+avg_one_bedroom_sqft,US,735,https://www.rentcafe.com/blog/rental-market/market-snapshots/national-average-apartment-size/
+avg_two_bedroom_sqft,US,1095,https://www.rentcafe.com/blog/rental-market/market-snapshots/national-average-apartment-size/
+median_new_single_family_sqft,US,~2150,https://www.census.gov/construction/chars/highlights.html
+secondary_bedroom_typical,US,10'x12',https://homeguide.com/articles/average-bedroom-size
+primary_bedroom_typical,US,14'x16' (12'x14' to 16'x16'),https://www.thisoldhouse.com/foundations/average-square-footage-of-a-bedroom
+living_room_typical,US,12'x18' (216 sq ft),https://www.wayfair.com/sca/ideas-and-advice/rooms/what-is-the-average-living-room-size-T24198

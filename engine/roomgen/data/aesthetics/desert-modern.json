@@ -1,0 +1,132 @@
+{
+  "id": "desert-modern",
+  "name": "Desert Modern",
+  "tagline": "Sunbaked, sculptural, serene.",
+  "description": "Calm desert modernism: sand, clay and sage tones, plaster and stone textures, cactus silhouettes, leather and woven seating, and clean architectural lines.",
+  "guest_appeal": "Scottsdale, Palm Springs, Joshua Tree and Texas Hill Country; couples and bachelorette groups. Pairs with pools and sunset outdoor spaces.",
+  "palette": [
+    {
+      "name": "Bone",
+      "hex": "#F0E9DF",
+      "role": "base"
+    },
+    {
+      "name": "Desert Sand",
+      "hex": "#D8C3A5",
+      "role": "secondary"
+    },
+    {
+      "name": "Clay",
+      "hex": "#B5785A",
+      "role": "accent"
+    },
+    {
+      "name": "Sage",
+      "hex": "#9AA58A",
+      "role": "accent"
+    },
+    {
+      "name": "Mesquite",
+      "hex": "#7A5639",
+      "role": "wood"
+    },
+    {
+      "name": "Aged Brass",
+      "hex": "#A88B5A",
+      "role": "metal"
+    }
+  ],
+  "materials": [
+    "plaster",
+    "leather",
+    "rattan",
+    "stone",
+    "mesquite wood"
+  ],
+  "textiles": [
+    "woven wool",
+    "linen",
+    "suede"
+  ],
+  "patterns": [
+    "Southwest-inspired stripe",
+    "solids",
+    "woven geometric"
+  ],
+  "sofa_options": [
+    "sand performance-linen sofa with wide arms",
+    "caramel leather sling-style sofa",
+    "low clay-colored performance sofa"
+  ],
+  "bed_options": [
+    "plaster-look platform bed",
+    "mesquite wood bed with leather-strap headboard",
+    "upholstered sand linen bed"
+  ],
+  "bedding_options": [
+    "bone linen duvet with clay sheets and a woven striped throw",
+    "sage quilt with sand shams",
+    "sand waffle coverlet with a terracotta lumbar"
+  ],
+  "focal_wall_options": [
+    "clay-toned limewash",
+    "textured plaster finish",
+    "sand-colored arched wall paint"
+  ],
+  "rug_options": [
+    "hand-woven wool rug in sand and rust stripes",
+    "cream flatweave with a geometric border",
+    "natural hide rug"
+  ],
+  "lighting_options": [
+    "sculptural plaster table lamps",
+    "woven pendant with brass detail",
+    "brass arc floor lamp"
+  ],
+  "art_options": [
+    "desert landscape photography",
+    "abstract sun prints in warm tones",
+    "large woven wall textile"
+  ],
+  "signature_options": [
+    "built-in plaster banquette with cushions",
+    "statement cactus garden in oversized planters",
+    "sunset lounge corner with a leather sling chair"
+  ],
+  "outdoor_options": [
+    "sling lounge chairs around a concrete fire table",
+    "rattan daybed with a sand canopy",
+    "pool loungers with striped towels and an umbrella"
+  ],
+  "accent_decor": [
+    "potted cactus",
+    "stoneware vessels",
+    "woven baskets",
+    "sculptural wood bowl"
+  ],
+  "photography": "bright editorial interior photography for a luxury vacation rental listing, warm late-afternoon desert sunlight, realistic materials and textures, styled and inviting, shot for a design magazine",
+  "avoid": [
+    "people",
+    "text",
+    "watermark",
+    "logo",
+    "distorted furniture",
+    "cluttered",
+    "fisheye distortion",
+    "cartoon",
+    "CGI look",
+    "oversaturated",
+    "dorm",
+    "cheap furniture",
+    "cowboy kitsch",
+    "cow skulls",
+    "neon"
+  ],
+  "shopping_keywords": [
+    "desert modern",
+    "clay",
+    "plaster",
+    "leather",
+    "woven"
+  ]
+}

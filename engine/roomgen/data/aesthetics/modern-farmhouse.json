@@ -1,0 +1,132 @@
+{
+  "id": "modern-farmhouse",
+  "name": "Modern Farmhouse",
+  "tagline": "Fresh, warm and welcoming.",
+  "description": "Updated farmhouse: crisp whites and warm wood, black metal accents, linen and ticking stripes, natural greenery, without the shiplap clich\u00e9s.",
+  "guest_appeal": "Wine country, small-town and drive-to markets; families and multi-generational groups. Broad appeal; feels clean and familiar.",
+  "palette": [
+    {
+      "name": "Crisp White",
+      "hex": "#F8F7F4",
+      "role": "base"
+    },
+    {
+      "name": "Linen",
+      "hex": "#E6DFD3",
+      "role": "secondary"
+    },
+    {
+      "name": "Warm Oak",
+      "hex": "#B08A5E",
+      "role": "wood"
+    },
+    {
+      "name": "Black",
+      "hex": "#1E1E1E",
+      "role": "metal"
+    },
+    {
+      "name": "Sage",
+      "hex": "#A5AF98",
+      "role": "accent"
+    },
+    {
+      "name": "Slate Blue",
+      "hex": "#6E7F8D",
+      "role": "accent"
+    }
+  ],
+  "materials": [
+    "warm oak",
+    "black metal",
+    "linen",
+    "stoneware",
+    "galvanized steel"
+  ],
+  "textiles": [
+    "linen",
+    "ticking stripe cotton",
+    "waffle weave"
+  ],
+  "patterns": [
+    "ticking stripe",
+    "plaid",
+    "gingham"
+  ],
+  "sofa_options": [
+    "white slipcovered performance sofa",
+    "oatmeal linen-look roll-arm sofa",
+    "slate blue performance sofa with oak legs"
+  ],
+  "bed_options": [
+    "oak bed with spindle headboard",
+    "black metal bed frame",
+    "upholstered linen wingback bed"
+  ],
+  "bedding_options": [
+    "white duvet with a sage throw and ticking stripe shams",
+    "linen quilt in oatmeal with a plaid throw",
+    "slate blue duvet with white sheets"
+  ],
+  "focal_wall_options": [
+    "board-and-batten painted sage",
+    "warm white vertical paneling",
+    "subtle stripe wallpaper"
+  ],
+  "rug_options": [
+    "vintage-style washable rug in blue and cream",
+    "jute rug with a black border",
+    "oatmeal flatweave"
+  ],
+  "lighting_options": [
+    "black metal lantern chandelier",
+    "oak and linen drum pendant",
+    "ceramic table lamps"
+  ],
+  "art_options": [
+    "vintage landscape oil prints",
+    "black and white farm photography",
+    "framed botanical prints"
+  ],
+  "signature_options": [
+    "styled breakfast nook with bench seating",
+    "open shelving with stoneware and greenery",
+    "oversized black-framed mirror in the entry"
+  ],
+  "outdoor_options": [
+    "rocking chairs on the porch with plaid throws",
+    "farm table under bistro lights",
+    "Adirondack chairs around a fire pit"
+  ],
+  "accent_decor": [
+    "olive branches in a stoneware jug",
+    "wood cutting boards",
+    "woven baskets",
+    "faux greenery"
+  ],
+  "photography": "bright editorial interior photography for a luxury vacation rental listing, soft diffused natural daylight, realistic materials and textures, styled and inviting, shot for a design magazine",
+  "avoid": [
+    "people",
+    "text",
+    "watermark",
+    "logo",
+    "distorted furniture",
+    "cluttered",
+    "fisheye distortion",
+    "cartoon",
+    "CGI look",
+    "oversaturated",
+    "dorm",
+    "cheap furniture",
+    "barn doors",
+    "word signs",
+    "distressed paint"
+  ],
+  "shopping_keywords": [
+    "modern farmhouse",
+    "oak",
+    "black metal",
+    "linen",
+    "neutral"
+  ]
+}

@@ -1,0 +1,2307 @@
+{
+  "furniture": {
+    "sofa": {
+      "id": "sofa",
+      "zone": "Furniture",
+      "name": "Sofa",
+      "base_query": "sofa",
+      "price": {
+        "save": [
+          500,
+          900
+        ],
+        "mid": [
+          1200,
+          2200
+        ],
+        "splurge": [
+          2800,
+          5000
+        ]
+      },
+      "size_rule": "dims",
+      "style_key": "sofa",
+      "rules": [
+        "Performance fabric (stain- and water-resistant, e.g. Crypton/Sunbrella-type) or leather: guests are hard on upholstery",
+        "Washable slipcover or removable cushion covers make turnovers easy"
+      ]
+    },
+    "sleeper_sofa": {
+      "id": "sleeper_sofa",
+      "zone": "Furniture",
+      "name": "Sleeper sofa (queen)",
+      "base_query": "queen sleeper sofa",
+      "price": {
+        "save": [
+          700,
+          1200
+        ],
+        "mid": [
+          1500,
+          2600
+        ],
+        "splurge": [
+          3000,
+          5500
+        ]
+      },
+      "size_rule": "dims",
+      "style_key": "sofa",
+      "rules": [
+        "Performance fabric (stain- and water-resistant, e.g. Crypton/Sunbrella-type) or leather: guests are hard on upholstery",
+        "Choose a memory-foam sleeper mattress; reviews mention sleeper comfort constantly"
+      ]
+    },
+    "sectional": {
+      "id": "sectional",
+      "zone": "Furniture",
+      "name": "Sectional chaise piece",
+      "base_query": "sectional chaise",
+      "price": {
+        "save": [
+          300,
+          600
+        ],
+        "mid": [
+          700,
+          1200
+        ],
+        "splurge": [
+          1500,
+          2800
+        ]
+      },
+      "size_rule": "dims",
+      "style_key": "sofa",
+      "rules": [
+        "Performance fabric (stain- and water-resistant, e.g. Crypton/Sunbrella-type) or leather: guests are hard on upholstery"
+      ]
+    },
+    "accent_chair": {
+      "id": "accent_chair",
+      "zone": "Furniture",
+      "name": "Accent chair",
+      "base_query": "accent chair",
+      "price": {
+        "save": [
+          150,
+          300
+        ],
+        "mid": [
+          400,
+          800
+        ],
+        "splurge": [
+          900,
+          1800
+        ]
+      },
+      "size_rule": "dims",
+      "style_key": "textile",
+      "rules": [
+        "Performance fabric (stain- and water-resistant, e.g. Crypton/Sunbrella-type) or leather: guests are hard on upholstery"
+      ]
+    },
+    "coffee_table": {
+      "id": "coffee_table",
+      "zone": "Furniture",
+      "name": "Coffee table",
+      "base_query": "coffee table",
+      "price": {
+        "save": [
+          100,
+          200
+        ],
+        "mid": [
+          300,
+          600
+        ],
+        "splurge": [
+          700,
+          1500
+        ]
+      },
+      "size_rule": "dims",
+      "style_key": "material",
+      "rules": [
+        "Rounded corners for families; sealed finish resists water rings"
+      ]
+    },
+    "side_table": {
+      "id": "side_table",
+      "zone": "Furniture",
+      "name": "Side table",
+      "base_query": "side table",
+      "price": {
+        "save": [
+          40,
+          90
+        ],
+        "mid": [
+          120,
+          250
+        ],
+        "splurge": [
+          300,
+          600
+        ]
+      },
+      "size_rule": "dims",
+      "style_key": "material"
+    },
+    "media_console": {
+      "id": "media_console",
+      "zone": "Furniture",
+      "name": "Media console",
+      "base_query": "media console",
+      "price": {
+        "save": [
+          150,
+          300
+        ],
+        "mid": [
+          400,
+          800
+        ],
+        "splurge": [
+          900,
+          1800
+        ]
+      },
+      "size_rule": "dims",
+      "style_key": "material",
+      "rules": [
+        "Solid wood or metal frame; avoid particleboard in high-use pieces"
+      ]
+    },
+    "tv": {
+      "id": "tv",
+      "zone": "Tech",
+      "name": "Smart TV + mount",
+      "base_query": "smart tv",
+      "price": {
+        "save": [
+          300,
+          450
+        ],
+        "mid": [
+          500,
+          800
+        ],
+        "splurge": [
+          900,
+          1500
+        ]
+      },
+      "size_rule": "tv",
+      "rules": [
+        "Wall-mount with a tilting mount; log guests out of streaming apps automatically"
+      ]
+    },
+    "dining_table": {
+      "id": "dining_table",
+      "zone": "Furniture",
+      "name": "Dining table",
+      "base_query": "dining table",
+      "price": {
+        "save": [
+          150,
+          350
+        ],
+        "mid": [
+          500,
+          1000
+        ],
+        "splurge": [
+          1200,
+          2500
+        ]
+      },
+      "size_rule": "dims",
+      "style_key": "material",
+      "rules": [
+        "Solid wood or metal frame; avoid particleboard in high-use pieces"
+      ]
+    },
+    "dining_chair": {
+      "id": "dining_chair",
+      "zone": "Furniture",
+      "name": "Dining chair",
+      "base_query": "dining chair",
+      "price": {
+        "save": [
+          40,
+          80
+        ],
+        "mid": [
+          120,
+          220
+        ],
+        "splurge": [
+          250,
+          500
+        ]
+      },
+      "style_key": "material",
+      "rules": [
+        "Wipeable seats; avoid light fabric on dining chairs"
+      ]
+    },
+    "dining_bench": {
+      "id": "dining_bench",
+      "zone": "Furniture",
+      "name": "Dining bench",
+      "base_query": "dining bench",
+      "price": {
+        "save": [
+          80,
+          160
+        ],
+        "mid": [
+          200,
+          400
+        ],
+        "splurge": [
+          450,
+          900
+        ]
+      },
+      "size_rule": "dims",
+      "style_key": "material"
+    },
+    "bar_stool": {
+      "id": "bar_stool",
+      "zone": "Furniture",
+      "name": "Counter stool",
+      "base_query": "counter height stool 26 inch",
+      "price": {
+        "save": [
+          50,
+          90
+        ],
+        "mid": [
+          120,
+          250
+        ],
+        "splurge": [
+          300,
+          600
+        ]
+      },
+      "style_key": "material",
+      "rules": [
+        "Counter height (24-26in seat) for 36in counters"
+      ]
+    },
+    "bed": {
+      "id": "bed",
+      "zone": "Furniture",
+      "name": "Bed frame",
+      "base_query": "bed frame",
+      "price": {
+        "save": [
+          200,
+          400
+        ],
+        "mid": [
+          600,
+          1200
+        ],
+        "splurge": [
+          1400,
+          3000
+        ]
+      },
+      "size_rule": "bed",
+      "style_key": "bed_style",
+      "rules": [
+        "Solid wood or metal frame; avoid particleboard in high-use pieces",
+        "Must be solid enough not to squeak or wobble"
+      ]
+    },
+    "bunk_bed": {
+      "id": "bunk_bed",
+      "zone": "Furniture",
+      "name": "Bunk bed",
+      "base_query": "bunk bed",
+      "price": {
+        "save": [
+          300,
+          600
+        ],
+        "mid": [
+          700,
+          1300
+        ],
+        "splurge": [
+          1500,
+          3000
+        ]
+      },
+      "size_rule": "bed",
+      "style_key": "material",
+      "rules": [
+        "Solid wood or metal frame; avoid particleboard in high-use pieces",
+        "Must meet ASTM F1427 / CPSC bunk bed standards, with guardrails on both sides"
+      ]
+    },
+    "daybed": {
+      "id": "daybed",
+      "zone": "Furniture",
+      "name": "Daybed",
+      "base_query": "twin daybed",
+      "price": {
+        "save": [
+          200,
+          400
+        ],
+        "mid": [
+          500,
+          900
+        ],
+        "splurge": [
+          1000,
+          2000
+        ]
+      },
+      "size_rule": "bed",
+      "style_key": "bed_style",
+      "rules": [
+        "Solid wood or metal frame; avoid particleboard in high-use pieces"
+      ]
+    },
+    "nightstand": {
+      "id": "nightstand",
+      "zone": "Furniture",
+      "name": "Nightstand",
+      "base_query": "nightstand",
+      "price": {
+        "save": [
+          60,
+          120
+        ],
+        "mid": [
+          180,
+          350
+        ],
+        "splurge": [
+          400,
+          800
+        ]
+      },
+      "style_key": "material",
+      "rules": [
+        "Look for built-in USB-C/USB-A charging, or add a charging pad"
+      ]
+    },
+    "dresser": {
+      "id": "dresser",
+      "zone": "Furniture",
+      "name": "Dresser",
+      "base_query": "dresser",
+      "price": {
+        "save": [
+          200,
+          400
+        ],
+        "mid": [
+          600,
+          1100
+        ],
+        "splurge": [
+          1300,
+          2500
+        ]
+      },
+      "size_rule": "dims",
+      "style_key": "material",
+      "rules": [
+        "Solid wood or metal frame; avoid particleboard in high-use pieces",
+        "Anchor to the wall (anti-tip kit): a liability requirement"
+      ]
+    },
+    "luggage_rack": {
+      "id": "luggage_rack",
+      "zone": "Furniture",
+      "name": "Luggage rack",
+      "base_query": "folding luggage rack",
+      "price": {
+        "save": [
+          30,
+          50
+        ],
+        "mid": [
+          60,
+          100
+        ],
+        "splurge": [
+          120,
+          200
+        ]
+      },
+      "style_key": "material"
+    },
+    "bed_bench": {
+      "id": "bed_bench",
+      "zone": "Furniture",
+      "name": "End-of-bed bench",
+      "base_query": "end of bed bench",
+      "price": {
+        "save": [
+          100,
+          200
+        ],
+        "mid": [
+          250,
+          450
+        ],
+        "splurge": [
+          500,
+          1000
+        ]
+      },
+      "size_rule": "dims",
+      "style_key": "textile",
+      "rules": [
+        "Performance fabric (stain- and water-resistant, e.g. Crypton/Sunbrella-type) or leather: guests are hard on upholstery"
+      ]
+    },
+    "outdoor_sofa": {
+      "id": "outdoor_sofa",
+      "zone": "Outdoor",
+      "name": "Outdoor sofa",
+      "base_query": "outdoor sofa",
+      "price": {
+        "save": [
+          300,
+          600
+        ],
+        "mid": [
+          800,
+          1500
+        ],
+        "splurge": [
+          1800,
+          3500
+        ]
+      },
+      "size_rule": "dims",
+      "style_key": "outdoor",
+      "rules": [
+        "Rated for outdoor use, with UV- and fade-resistant cushions"
+      ]
+    },
+    "outdoor_chair": {
+      "id": "outdoor_chair",
+      "zone": "Outdoor",
+      "name": "Outdoor lounge chair",
+      "base_query": "outdoor lounge chair",
+      "price": {
+        "save": [
+          80,
+          180
+        ],
+        "mid": [
+          250,
+          500
+        ],
+        "splurge": [
+          600,
+          1200
+        ]
+      },
+      "style_key": "outdoor",
+      "rules": [
+        "Rated for outdoor use, with UV- and fade-resistant cushions"
+      ]
+    },
+    "outdoor_dining_table": {
+      "id": "outdoor_dining_table",
+      "zone": "Outdoor",
+      "name": "Outdoor dining table",
+      "base_query": "outdoor dining table",
+      "price": {
+        "save": [
+          150,
+          350
+        ],
+        "mid": [
+          500,
+          1000
+        ],
+        "splurge": [
+          1200,
+          2500
+        ]
+      },
+      "size_rule": "dims",
+      "style_key": "outdoor",
+      "rules": [
+        "Rated for outdoor use, with UV- and fade-resistant cushions"
+      ]
+    },
+    "outdoor_dining_chair": {
+      "id": "outdoor_dining_chair",
+      "zone": "Outdoor",
+      "name": "Outdoor dining chair",
+      "base_query": "outdoor dining chair",
+      "price": {
+        "save": [
+          40,
+          80
+        ],
+        "mid": [
+          100,
+          200
+        ],
+        "splurge": [
+          250,
+          450
+        ]
+      },
+      "style_key": "outdoor",
+      "rules": [
+        "Rated for outdoor use, with UV- and fade-resistant cushions"
+      ]
+    },
+    "fire_pit": {
+      "id": "fire_pit",
+      "zone": "Outdoor",
+      "name": "Fire pit table (propane)",
+      "base_query": "propane fire pit table",
+      "price": {
+        "save": [
+          150,
+          300
+        ],
+        "mid": [
+          400,
+          800
+        ],
+        "splurge": [
+          900,
+          2000
+        ]
+      },
+      "size_rule": "dims",
+      "style_key": "outdoor",
+      "rules": [
+        "Propane rather than wood: easier for guests and often required by HOA or insurance; check local rules"
+      ]
+    }
+  },
+  "bed_kit": [
+    {
+      "id": "mattress",
+      "zone": "Bed",
+      "name": "Mattress",
+      "base_query": "hybrid mattress medium firm",
+      "price": {
+        "save": [
+          200,
+          400
+        ],
+        "mid": [
+          500,
+          900
+        ],
+        "splurge": [
+          1000,
+          2000
+        ]
+      },
+      "size_rule": "mattress",
+      "rules": [
+        "Medium-firm hybrid suits the most guests; 'comfortable bed' is the top amenity in reviews"
+      ]
+    },
+    {
+      "id": "mattress-protector",
+      "zone": "Bed",
+      "name": "Waterproof mattress encasement",
+      "base_query": "waterproof zippered mattress encasement",
+      "price": {
+        "save": [
+          25,
+          45
+        ],
+        "mid": [
+          50,
+          80
+        ],
+        "splurge": [
+          90,
+          150
+        ]
+      },
+      "qty_rule": "per_bed:2",
+      "size_rule": "mattress",
+      "rules": [
+        "Keep a spare set for every bed so turnovers don't wait on laundry"
+      ]
+    },
+    {
+      "id": "sheets",
+      "zone": "Bed",
+      "name": "Sheet set (white)",
+      "base_query": "white percale sheet set",
+      "price": {
+        "save": [
+          25,
+          45
+        ],
+        "mid": [
+          60,
+          120
+        ],
+        "splurge": [
+          150,
+          300
+        ]
+      },
+      "qty_rule": "per_bed:3",
+      "size_rule": "mattress",
+      "rules": [
+        "White or bleach-safe sheets and towels make it easy to remove stains between guests",
+        "Three sets per bed: one on the bed, one in the wash, one spare"
+      ]
+    },
+    {
+      "id": "duvet-insert",
+      "zone": "Bed",
+      "name": "Duvet insert",
+      "base_query": "down alternative duvet insert",
+      "price": {
+        "save": [
+          40,
+          70
+        ],
+        "mid": [
+          90,
+          160
+        ],
+        "splurge": [
+          200,
+          400
+        ]
+      },
+      "size_rule": "mattress"
+    },
+    {
+      "id": "duvet-cover",
+      "zone": "Bed",
+      "name": "Duvet cover",
+      "base_query": "duvet cover",
+      "price": {
+        "save": [
+          35,
+          60
+        ],
+        "mid": [
+          80,
+          160
+        ],
+        "splurge": [
+          200,
+          400
+        ]
+      },
+      "qty_rule": "per_bed:2",
+      "size_rule": "mattress",
+      "style_key": "bedding",
+      "rules": [
+        "Keep a spare set for every bed so turnovers don't wait on laundry"
+      ]
+    },
+    {
+      "id": "pillows",
+      "zone": "Bed",
+      "name": "Sleeping pillows (firm + soft)",
+      "base_query": "hotel bed pillows",
+      "price": {
+        "save": [
+          15,
+          25
+        ],
+        "mid": [
+          30,
+          60
+        ],
+        "splurge": [
+          80,
+          150
+        ]
+      },
+      "qty_rule": "per_sleeper:2",
+      "rules": [
+        "Give each guest one firm and one soft pillow"
+      ]
+    },
+    {
+      "id": "pillow-protectors",
+      "zone": "Bed",
+      "name": "Pillow protectors",
+      "base_query": "zippered waterproof pillow protectors",
+      "price": {
+        "save": [
+          5,
+          8
+        ],
+        "mid": [
+          8,
+          15
+        ],
+        "splurge": [
+          15,
+          25
+        ]
+      },
+      "qty_rule": "per_sleeper:2"
+    },
+    {
+      "id": "throw-pillows",
+      "zone": "Bed",
+      "name": "Decorative shams & pillows",
+      "base_query": "decorative pillow covers",
+      "price": {
+        "save": [
+          15,
+          30
+        ],
+        "mid": [
+          35,
+          70
+        ],
+        "splurge": [
+          80,
+          150
+        ]
+      },
+      "qty_rule": "per_bed:2",
+      "style_key": "bedding",
+      "when": "not_bunk"
+    },
+    {
+      "id": "bed-throw",
+      "zone": "Bed",
+      "name": "Throw blanket",
+      "base_query": "throw blanket",
+      "price": {
+        "save": [
+          25,
+          45
+        ],
+        "mid": [
+          50,
+          100
+        ],
+        "splurge": [
+          120,
+          250
+        ]
+      },
+      "style_key": "textile"
+    }
+  ],
+  "room_kits": {
+    "living": [
+      {
+        "id": "rug",
+        "zone": "Floor",
+        "name": "Area rug",
+        "base_query": "area rug",
+        "price": {
+          "save": [
+            80,
+            200
+          ],
+          "mid": [
+            250,
+            600
+          ],
+          "splurge": [
+            800,
+            2000
+          ]
+        },
+        "size_rule": "rug",
+        "style_key": "rug",
+        "rules": [
+          "Low pile, washable or wool: easy to vacuum during turnovers"
+        ]
+      },
+      {
+        "id": "rug-pad",
+        "zone": "Floor",
+        "name": "Rug pad",
+        "base_query": "non slip rug pad",
+        "price": {
+          "save": [
+            20,
+            40
+          ],
+          "mid": [
+            40,
+            80
+          ],
+          "splurge": [
+            90,
+            160
+          ]
+        },
+        "size_rule": "rug"
+      },
+      {
+        "id": "throw-pillows",
+        "zone": "Living",
+        "name": "Throw pillows",
+        "base_query": "throw pillow covers with inserts",
+        "price": {
+          "save": [
+            15,
+            30
+          ],
+          "mid": [
+            35,
+            70
+          ],
+          "splurge": [
+            80,
+            150
+          ]
+        },
+        "qty_rule": "4",
+        "style_key": "accent",
+        "rules": [
+          "Zippered covers so they can be washed"
+        ]
+      },
+      {
+        "id": "throw",
+        "zone": "Living",
+        "name": "Throw blankets",
+        "base_query": "throw blanket",
+        "price": {
+          "save": [
+            25,
+            45
+          ],
+          "mid": [
+            50,
+            100
+          ],
+          "splurge": [
+            120,
+            250
+          ]
+        },
+        "qty_rule": "2",
+        "style_key": "textile"
+      },
+      {
+        "id": "art",
+        "zone": "Walls",
+        "name": "Statement art",
+        "base_query": "large framed wall art",
+        "price": {
+          "save": [
+            60,
+            150
+          ],
+          "mid": [
+            200,
+            500
+          ],
+          "splurge": [
+            600,
+            1500
+          ]
+        },
+        "size_rule": "art_sofa",
+        "style_key": "art",
+        "rules": [
+          "Mount securely: heavy frames need wall anchors or a French cleat"
+        ]
+      },
+      {
+        "id": "floor-lamp",
+        "zone": "Light",
+        "name": "Floor lamp",
+        "base_query": "floor lamp",
+        "price": {
+          "save": [
+            50,
+            100
+          ],
+          "mid": [
+            150,
+            300
+          ],
+          "splurge": [
+            350,
+            800
+          ]
+        },
+        "style_key": "material",
+        "rules": [
+          "Warm 2700K bulbs; smart bulbs let you set the scene for photos"
+        ]
+      },
+      {
+        "id": "table-lamp",
+        "zone": "Light",
+        "name": "Table lamp",
+        "base_query": "table lamp",
+        "price": {
+          "save": [
+            40,
+            80
+          ],
+          "mid": [
+            100,
+            200
+          ],
+          "splurge": [
+            250,
+            500
+          ]
+        },
+        "style_key": "lighting"
+      },
+      {
+        "id": "curtains",
+        "zone": "Window",
+        "name": "Curtain panels",
+        "base_query": "curtain panels",
+        "price": {
+          "save": [
+            25,
+            50
+          ],
+          "mid": [
+            60,
+            120
+          ],
+          "splurge": [
+            150,
+            300
+          ]
+        },
+        "qty_rule": "per_panel:1",
+        "size_rule": "curtains",
+        "style_key": "textile"
+      },
+      {
+        "id": "curtain-rod",
+        "zone": "Window",
+        "name": "Curtain rod",
+        "base_query": "curtain rod",
+        "price": {
+          "save": [
+            20,
+            40
+          ],
+          "mid": [
+            50,
+            90
+          ],
+          "splurge": [
+            100,
+            200
+          ]
+        },
+        "qty_rule": "per_window:1",
+        "size_rule": "rod"
+      },
+      {
+        "id": "signature",
+        "zone": "Statement",
+        "name": "Signature photo moment",
+        "base_query": "",
+        "price": {
+          "save": [
+            150,
+            400
+          ],
+          "mid": [
+            500,
+            1200
+          ],
+          "splurge": [
+            1500,
+            3500
+          ]
+        },
+        "style_key": "signature",
+        "rules": [
+          "Your listing's hero shot: put it in the first photo"
+        ]
+      },
+      {
+        "id": "coffee-table-decor",
+        "zone": "Living",
+        "name": "Coffee table styling (books, tray, vase)",
+        "base_query": "coffee table books decor tray",
+        "price": {
+          "save": [
+            40,
+            80
+          ],
+          "mid": [
+            100,
+            200
+          ],
+          "splurge": [
+            250,
+            500
+          ]
+        },
+        "style_key": "decor"
+      },
+      {
+        "id": "plants",
+        "zone": "Living",
+        "name": "Plants (faux, high quality)",
+        "base_query": "realistic faux plant tall",
+        "price": {
+          "save": [
+            40,
+            90
+          ],
+          "mid": [
+            120,
+            250
+          ],
+          "splurge": [
+            300,
+            600
+          ]
+        },
+        "qty_rule": "2",
+        "rules": [
+          "Faux, so turnover cleaners don't have to water them"
+        ]
+      },
+      {
+        "id": "games",
+        "zone": "Living",
+        "name": "Board games & cards",
+        "base_query": "family board games set",
+        "price": {
+          "save": [
+            30,
+            50
+          ],
+          "mid": [
+            50,
+            100
+          ],
+          "splurge": [
+            100,
+            200
+          ]
+        }
+      }
+    ],
+    "kitchen": [
+      {
+        "id": "cookware",
+        "zone": "Kitchen",
+        "name": "Cookware set (nonstick + stainless)",
+        "base_query": "cookware set nonstick stainless",
+        "price": {
+          "save": [
+            80,
+            150
+          ],
+          "mid": [
+            200,
+            400
+          ],
+          "splurge": [
+            450,
+            900
+          ]
+        },
+        "rules": [
+          "Induction-compatible and dishwasher-safe"
+        ]
+      },
+      {
+        "id": "knives",
+        "zone": "Kitchen",
+        "name": "Knife block set",
+        "base_query": "knife block set",
+        "price": {
+          "save": [
+            40,
+            80
+          ],
+          "mid": [
+            100,
+            200
+          ],
+          "splurge": [
+            250,
+            500
+          ]
+        }
+      },
+      {
+        "id": "dinnerware",
+        "zone": "Kitchen",
+        "name": "Dinnerware (plates, bowls)",
+        "base_query": "dinnerware set",
+        "price": {
+          "save": [
+            40,
+            80
+          ],
+          "mid": [
+            100,
+            200
+          ],
+          "splurge": [
+            250,
+            500
+          ]
+        },
+        "qty_rule": "1",
+        "size_rule": "place_settings",
+        "rules": [
+          "Two place settings per guest; choose a style that's easy to replace"
+        ]
+      },
+      {
+        "id": "glassware",
+        "zone": "Kitchen",
+        "name": "Glassware (water + wine)",
+        "base_query": "drinking glasses and stemless wine glasses set",
+        "price": {
+          "save": [
+            30,
+            60
+          ],
+          "mid": [
+            70,
+            140
+          ],
+          "splurge": [
+            150,
+            300
+          ]
+        },
+        "size_rule": "place_settings"
+      },
+      {
+        "id": "flatware",
+        "zone": "Kitchen",
+        "name": "Flatware",
+        "base_query": "flatware set service for 12",
+        "price": {
+          "save": [
+            30,
+            60
+          ],
+          "mid": [
+            70,
+            140
+          ],
+          "splurge": [
+            150,
+            300
+          ]
+        },
+        "size_rule": "place_settings"
+      },
+      {
+        "id": "mugs",
+        "zone": "Kitchen",
+        "name": "Coffee mugs",
+        "base_query": "stoneware coffee mugs set",
+        "price": {
+          "save": [
+            20,
+            35
+          ],
+          "mid": [
+            40,
+            70
+          ],
+          "splurge": [
+            80,
+            150
+          ]
+        },
+        "style_key": "material"
+      },
+      {
+        "id": "utensils",
+        "zone": "Kitchen",
+        "name": "Cooking utensils & tools",
+        "base_query": "kitchen utensil set",
+        "price": {
+          "save": [
+            25,
+            45
+          ],
+          "mid": [
+            50,
+            90
+          ],
+          "splurge": [
+            100,
+            200
+          ]
+        }
+      },
+      {
+        "id": "bakeware",
+        "zone": "Kitchen",
+        "name": "Bakeware & cutting boards",
+        "base_query": "baking sheet and cutting board set",
+        "price": {
+          "save": [
+            30,
+            60
+          ],
+          "mid": [
+            70,
+            120
+          ],
+          "splurge": [
+            150,
+            250
+          ]
+        }
+      },
+      {
+        "id": "coffee-maker",
+        "zone": "Kitchen",
+        "name": "Coffee maker (drip + pods)",
+        "base_query": "dual coffee maker drip and pod",
+        "price": {
+          "save": [
+            60,
+            120
+          ],
+          "mid": [
+            150,
+            250
+          ],
+          "splurge": [
+            300,
+            600
+          ]
+        },
+        "rules": [
+          "A combined drip and pod machine covers both kinds of guest"
+        ]
+      },
+      {
+        "id": "kettle",
+        "zone": "Kitchen",
+        "name": "Electric kettle",
+        "base_query": "electric kettle",
+        "price": {
+          "save": [
+            25,
+            40
+          ],
+          "mid": [
+            50,
+            90
+          ],
+          "splurge": [
+            100,
+            180
+          ]
+        }
+      },
+      {
+        "id": "toaster",
+        "zone": "Kitchen",
+        "name": "Toaster",
+        "base_query": "2 slice toaster",
+        "price": {
+          "save": [
+            25,
+            40
+          ],
+          "mid": [
+            50,
+            90
+          ],
+          "splurge": [
+            100,
+            200
+          ]
+        }
+      },
+      {
+        "id": "dish-towels",
+        "zone": "Kitchen",
+        "name": "Dish towels",
+        "base_query": "cotton dish towels set",
+        "price": {
+          "save": [
+            15,
+            25
+          ],
+          "mid": [
+            25,
+            45
+          ],
+          "splurge": [
+            50,
+            90
+          ]
+        }
+      },
+      {
+        "id": "pendant",
+        "zone": "Light",
+        "name": "Statement pendant over table",
+        "base_query": "dining pendant light",
+        "price": {
+          "save": [
+            80,
+            200
+          ],
+          "mid": [
+            250,
+            600
+          ],
+          "splurge": [
+            700,
+            1800
+          ]
+        },
+        "style_key": "lighting",
+        "rules": [
+          "Hardwired: needs an electrician"
+        ]
+      },
+      {
+        "id": "table-decor",
+        "zone": "Kitchen",
+        "name": "Table styling (vase, runner)",
+        "base_query": "table runner and vase",
+        "price": {
+          "save": [
+            30,
+            60
+          ],
+          "mid": [
+            70,
+            140
+          ],
+          "splurge": [
+            150,
+            300
+          ]
+        },
+        "style_key": "decor"
+      },
+      {
+        "id": "trash",
+        "zone": "Kitchen",
+        "name": "Step trash + recycling can",
+        "base_query": "dual compartment step trash can",
+        "price": {
+          "save": [
+            40,
+            80
+          ],
+          "mid": [
+            90,
+            150
+          ],
+          "splurge": [
+            160,
+            250
+          ]
+        }
+      }
+    ],
+    "bedroom": [
+      {
+        "id": "lamp",
+        "zone": "Light",
+        "name": "Bedside lamp",
+        "base_query": "bedside table lamp with usb port",
+        "price": {
+          "save": [
+            30,
+            60
+          ],
+          "mid": [
+            80,
+            160
+          ],
+          "splurge": [
+            200,
+            400
+          ]
+        },
+        "qty_rule": "per_nightstand:1",
+        "style_key": "lighting"
+      },
+      {
+        "id": "reading-light",
+        "zone": "Light",
+        "name": "Bunk reading light",
+        "base_query": "rechargeable clip on reading light",
+        "price": {
+          "save": [
+            15,
+            25
+          ],
+          "mid": [
+            25,
+            45
+          ],
+          "splurge": [
+            50,
+            90
+          ]
+        },
+        "qty_rule": "per_bunk_mattress:1",
+        "when": "bunk"
+      },
+      {
+        "id": "blackout-curtains",
+        "zone": "Window",
+        "name": "Blackout curtain panels",
+        "base_query": "blackout curtain panels",
+        "price": {
+          "save": [
+            25,
+            50
+          ],
+          "mid": [
+            60,
+            120
+          ],
+          "splurge": [
+            150,
+            300
+          ]
+        },
+        "qty_rule": "per_panel:1",
+        "size_rule": "curtains",
+        "style_key": "textile",
+        "rules": [
+          "Blackout is a top-requested amenity for bedrooms"
+        ]
+      },
+      {
+        "id": "curtain-rod",
+        "zone": "Window",
+        "name": "Curtain rod",
+        "base_query": "curtain rod",
+        "price": {
+          "save": [
+            20,
+            40
+          ],
+          "mid": [
+            50,
+            90
+          ],
+          "splurge": [
+            100,
+            200
+          ]
+        },
+        "qty_rule": "per_window:1",
+        "size_rule": "rod"
+      },
+      {
+        "id": "art",
+        "zone": "Walls",
+        "name": "Art above bed",
+        "base_query": "framed wall art",
+        "price": {
+          "save": [
+            50,
+            120
+          ],
+          "mid": [
+            150,
+            350
+          ],
+          "splurge": [
+            400,
+            1000
+          ]
+        },
+        "size_rule": "art_bed",
+        "style_key": "art",
+        "rules": [
+          "Above a bed, use a French cleat or security hangers"
+        ]
+      },
+      {
+        "id": "rug",
+        "zone": "Floor",
+        "name": "Area rug",
+        "base_query": "area rug",
+        "price": {
+          "save": [
+            80,
+            180
+          ],
+          "mid": [
+            220,
+            500
+          ],
+          "splurge": [
+            700,
+            1600
+          ]
+        },
+        "size_rule": "rug",
+        "style_key": "rug"
+      },
+      {
+        "id": "rug-pad",
+        "zone": "Floor",
+        "name": "Rug pad",
+        "base_query": "non slip rug pad",
+        "price": {
+          "save": [
+            20,
+            40
+          ],
+          "mid": [
+            40,
+            80
+          ],
+          "splurge": [
+            90,
+            160
+          ]
+        },
+        "size_rule": "rug"
+      },
+      {
+        "id": "mirror",
+        "zone": "Walls",
+        "name": "Full-length mirror",
+        "base_query": "full length floor mirror",
+        "price": {
+          "save": [
+            50,
+            100
+          ],
+          "mid": [
+            150,
+            300
+          ],
+          "splurge": [
+            350,
+            800
+          ]
+        },
+        "style_key": "material"
+      },
+      {
+        "id": "hangers",
+        "zone": "Storage",
+        "name": "Matching hangers (20)",
+        "base_query": "velvet slim hangers 20 pack",
+        "price": {
+          "save": [
+            15,
+            25
+          ],
+          "mid": [
+            25,
+            40
+          ],
+          "splurge": [
+            45,
+            80
+          ]
+        }
+      },
+      {
+        "id": "luggage-rack",
+        "zone": "Storage",
+        "name": "Luggage rack",
+        "base_query": "folding luggage rack",
+        "price": {
+          "save": [
+            30,
+            50
+          ],
+          "mid": [
+            60,
+            100
+          ],
+          "splurge": [
+            120,
+            200
+          ]
+        },
+        "when": "no_luggage_rack"
+      }
+    ],
+    "loft": [
+      {
+        "id": "lamp",
+        "zone": "Light",
+        "name": "Bedside lamp",
+        "base_query": "bedside lamp with usb port",
+        "price": {
+          "save": [
+            30,
+            60
+          ],
+          "mid": [
+            80,
+            160
+          ],
+          "splurge": [
+            200,
+            400
+          ]
+        },
+        "qty_rule": "per_bed:1",
+        "style_key": "lighting"
+      },
+      {
+        "id": "art",
+        "zone": "Walls",
+        "name": "Art",
+        "base_query": "framed wall art",
+        "price": {
+          "save": [
+            50,
+            120
+          ],
+          "mid": [
+            150,
+            350
+          ],
+          "splurge": [
+            400,
+            1000
+          ]
+        },
+        "size_rule": "art_bed",
+        "style_key": "art"
+      },
+      {
+        "id": "rug",
+        "zone": "Floor",
+        "name": "Area rug",
+        "base_query": "area rug",
+        "price": {
+          "save": [
+            80,
+            180
+          ],
+          "mid": [
+            220,
+            500
+          ],
+          "splurge": [
+            700,
+            1600
+          ]
+        },
+        "size_rule": "rug",
+        "style_key": "rug"
+      },
+      {
+        "id": "baskets",
+        "zone": "Storage",
+        "name": "Storage baskets",
+        "base_query": "woven storage baskets",
+        "price": {
+          "save": [
+            25,
+            45
+          ],
+          "mid": [
+            50,
+            90
+          ],
+          "splurge": [
+            100,
+            200
+          ]
+        },
+        "qty_rule": "2",
+        "style_key": "material"
+      }
+    ],
+    "bath": [
+      {
+        "id": "bath-mat",
+        "zone": "Bath",
+        "name": "Bath mats",
+        "base_query": "cotton bath mat",
+        "price": {
+          "save": [
+            15,
+            25
+          ],
+          "mid": [
+            25,
+            45
+          ],
+          "splurge": [
+            50,
+            90
+          ]
+        },
+        "qty_rule": "2",
+        "rules": [
+          "White or bleach-safe sheets and towels make it easy to remove stains between guests"
+        ]
+      },
+      {
+        "id": "shower-curtain",
+        "zone": "Bath",
+        "name": "Shower curtain + liner + hooks",
+        "base_query": "shower curtain",
+        "price": {
+          "save": [
+            20,
+            40
+          ],
+          "mid": [
+            45,
+            90
+          ],
+          "splurge": [
+            100,
+            200
+          ]
+        },
+        "style_key": "textile",
+        "when": "tub"
+      },
+      {
+        "id": "dispensers",
+        "zone": "Bath",
+        "name": "Refillable shampoo/conditioner/body wash dispensers",
+        "base_query": "refillable shower dispenser set",
+        "price": {
+          "save": [
+            25,
+            45
+          ],
+          "mid": [
+            50,
+            90
+          ],
+          "splurge": [
+            100,
+            200
+          ]
+        },
+        "rules": [
+          "Refillable, wall-mounted dispensers are cheaper per stay and less wasteful"
+        ]
+      },
+      {
+        "id": "hair-dryer",
+        "zone": "Bath",
+        "name": "Hair dryer",
+        "base_query": "hair dryer",
+        "price": {
+          "save": [
+            25,
+            40
+          ],
+          "mid": [
+            50,
+            90
+          ],
+          "splurge": [
+            100,
+            250
+          ]
+        }
+      },
+      {
+        "id": "towel-hooks",
+        "zone": "Bath",
+        "name": "Towel hooks / bar",
+        "base_query": "towel hooks",
+        "price": {
+          "save": [
+            15,
+            30
+          ],
+          "mid": [
+            35,
+            70
+          ],
+          "splurge": [
+            80,
+            150
+          ]
+        },
+        "style_key": "material"
+      },
+      {
+        "id": "bath-trash",
+        "zone": "Bath",
+        "name": "Lidded trash can",
+        "base_query": "small bathroom trash can with lid",
+        "price": {
+          "save": [
+            15,
+            25
+          ],
+          "mid": [
+            25,
+            45
+          ],
+          "splurge": [
+            50,
+            90
+          ]
+        }
+      },
+      {
+        "id": "bath-decor",
+        "zone": "Bath",
+        "name": "Bath styling (tray, plant, art)",
+        "base_query": "bathroom decor set",
+        "price": {
+          "save": [
+            25,
+            50
+          ],
+          "mid": [
+            60,
+            120
+          ],
+          "splurge": [
+            150,
+            300
+          ]
+        },
+        "style_key": "decor"
+      }
+    ],
+    "outdoor": [
+      {
+        "id": "outdoor-rug",
+        "zone": "Outdoor",
+        "name": "Outdoor rug",
+        "base_query": "outdoor rug",
+        "price": {
+          "save": [
+            60,
+            150
+          ],
+          "mid": [
+            200,
+            400
+          ],
+          "splurge": [
+            500,
+            1000
+          ]
+        },
+        "size_rule": "rug",
+        "style_key": "rug",
+        "rules": [
+          "Rated for outdoor use, with UV- and fade-resistant cushions"
+        ]
+      },
+      {
+        "id": "outdoor-pillows",
+        "zone": "Outdoor",
+        "name": "Outdoor pillows",
+        "base_query": "outdoor throw pillows",
+        "price": {
+          "save": [
+            15,
+            30
+          ],
+          "mid": [
+            35,
+            60
+          ],
+          "splurge": [
+            70,
+            140
+          ]
+        },
+        "qty_rule": "4",
+        "style_key": "accent",
+        "rules": [
+          "Rated for outdoor use, with UV- and fade-resistant cushions"
+        ]
+      },
+      {
+        "id": "string-lights",
+        "zone": "Outdoor",
+        "name": "Caf\u00e9 string lights",
+        "base_query": "outdoor string lights",
+        "price": {
+          "save": [
+            30,
+            60
+          ],
+          "mid": [
+            70,
+            140
+          ],
+          "splurge": [
+            150,
+            300
+          ]
+        },
+        "rules": [
+          "Commercial-grade, shatterproof bulbs; put them on a timer"
+        ]
+      },
+      {
+        "id": "planters",
+        "zone": "Outdoor",
+        "name": "Planters + plants",
+        "base_query": "large outdoor planters",
+        "price": {
+          "save": [
+            50,
+            100
+          ],
+          "mid": [
+            150,
+            300
+          ],
+          "splurge": [
+            350,
+            800
+          ]
+        },
+        "qty_rule": "2",
+        "style_key": "material"
+      },
+      {
+        "id": "umbrella",
+        "zone": "Outdoor",
+        "name": "Market umbrella + base",
+        "base_query": "patio umbrella with base",
+        "price": {
+          "save": [
+            80,
+            150
+          ],
+          "mid": [
+            200,
+            400
+          ],
+          "splurge": [
+            500,
+            1200
+          ]
+        },
+        "style_key": "outdoor",
+        "when": "outdoor_dining"
+      }
+    ]
+  },
+  "property_kit": [
+    {
+      "id": "smoke-co",
+      "zone": "Safety",
+      "name": "Smoke + CO alarms",
+      "base_query": "combination smoke carbon monoxide detector",
+      "price": {
+        "save": [
+          25,
+          40
+        ],
+        "mid": [
+          40,
+          60
+        ],
+        "splurge": [
+          60,
+          120
+        ]
+      },
+      "qty_rule": "per_bedroom_plus:2",
+      "rules": [
+        "Must meet local fire code; smoke and CO alarms are often required by STR permits",
+        "Airbnb asks hosts to declare smoke and CO alarms"
+      ]
+    },
+    {
+      "id": "extinguisher",
+      "zone": "Safety",
+      "name": "Fire extinguisher",
+      "base_query": "fire extinguisher kitchen ABC",
+      "price": {
+        "save": [
+          25,
+          40
+        ],
+        "mid": [
+          40,
+          60
+        ],
+        "splurge": [
+          60,
+          100
+        ]
+      },
+      "rules": [
+        "Must meet local fire code; smoke and CO alarms are often required by STR permits"
+      ]
+    },
+    {
+      "id": "first-aid",
+      "zone": "Safety",
+      "name": "First aid kit",
+      "base_query": "first aid kit",
+      "price": {
+        "save": [
+          20,
+          35
+        ],
+        "mid": [
+          35,
+          60
+        ],
+        "splurge": [
+          60,
+          100
+        ]
+      }
+    },
+    {
+      "id": "smart-lock",
+      "zone": "Tech",
+      "name": "Smart lock (keypad)",
+      "base_query": "smart lock keypad deadbolt",
+      "price": {
+        "save": [
+          100,
+          150
+        ],
+        "mid": [
+          180,
+          280
+        ],
+        "splurge": [
+          300,
+          450
+        ]
+      },
+      "rules": [
+        "Unique codes per guest, so you don't have to hand over keys"
+      ]
+    },
+    {
+      "id": "noise-monitor",
+      "zone": "Tech",
+      "name": "Noise/occupancy monitor",
+      "base_query": "airbnb noise monitor privacy safe",
+      "price": {
+        "save": [
+          100,
+          150
+        ],
+        "mid": [
+          150,
+          250
+        ],
+        "splurge": [
+          250,
+          400
+        ]
+      },
+      "rules": [
+        "Decibel monitoring only, no audio recording. Disclose it in the listing"
+      ]
+    },
+    {
+      "id": "wifi",
+      "zone": "Tech",
+      "name": "Mesh Wi-Fi",
+      "base_query": "mesh wifi system",
+      "price": {
+        "save": [
+          80,
+          150
+        ],
+        "mid": [
+          200,
+          350
+        ],
+        "splurge": [
+          400,
+          700
+        ]
+      },
+      "rules": [
+        "Fast Wi-Fi is an essential amenity for remote workers; post the speed-test result in your listing"
+      ]
+    },
+    {
+      "id": "bath-towels",
+      "zone": "Bath",
+      "name": "Bath towels (white)",
+      "base_query": "white bath towels hotel",
+      "price": {
+        "save": [
+          8,
+          15
+        ],
+        "mid": [
+          15,
+          30
+        ],
+        "splurge": [
+          35,
+          60
+        ]
+      },
+      "qty_rule": "per_sleeps:2",
+      "rules": [
+        "White or bleach-safe sheets and towels make it easy to remove stains between guests"
+      ]
+    },
+    {
+      "id": "hand-towels",
+      "zone": "Bath",
+      "name": "Hand towels (white)",
+      "base_query": "white hand towels",
+      "price": {
+        "save": [
+          4,
+          8
+        ],
+        "mid": [
+          8,
+          15
+        ],
+        "splurge": [
+          15,
+          30
+        ]
+      },
+      "qty_rule": "per_sleeps:1",
+      "rules": [
+        "White or bleach-safe sheets and towels make it easy to remove stains between guests"
+      ]
+    },
+    {
+      "id": "washcloths",
+      "zone": "Bath",
+      "name": "Washcloths (white)",
+      "base_query": "white washcloths",
+      "price": {
+        "save": [
+          2,
+          4
+        ],
+        "mid": [
+          4,
+          8
+        ],
+        "splurge": [
+          8,
+          15
+        ]
+      },
+      "qty_rule": "per_sleeps:2",
+      "rules": [
+        "White or bleach-safe sheets and towels make it easy to remove stains between guests"
+      ]
+    },
+    {
+      "id": "vacuum",
+      "zone": "Essentials",
+      "name": "Cordless vacuum",
+      "base_query": "cordless stick vacuum",
+      "price": {
+        "save": [
+          100,
+          200
+        ],
+        "mid": [
+          250,
+          450
+        ],
+        "splurge": [
+          500,
+          800
+        ]
+      }
+    },
+    {
+      "id": "iron",
+      "zone": "Essentials",
+      "name": "Iron + ironing board",
+      "base_query": "steam iron and ironing board",
+      "price": {
+        "save": [
+          40,
+          70
+        ],
+        "mid": [
+          80,
+          140
+        ],
+        "splurge": [
+          150,
+          250
+        ]
+      }
+    },
+    {
+      "id": "guidebook",
+      "zone": "Essentials",
+      "name": "Welcome sign / guidebook frame + Wi-Fi card",
+      "base_query": "wifi password sign frame",
+      "price": {
+        "save": [
+          15,
+          30
+        ],
+        "mid": [
+          30,
+          60
+        ],
+        "splurge": [
+          60,
+          120
+        ]
+      },
+      "style_key": "material"
+    },
+    {
+      "id": "entry",
+      "zone": "Essentials",
+      "name": "Entry hooks, tray + doormat",
+      "base_query": "entryway wall hooks and doormat",
+      "price": {
+        "save": [
+          40,
+          80
+        ],
+        "mid": [
+          90,
+          160
+        ],
+        "splurge": [
+          180,
+          350
+        ]
+      },
+      "style_key": "material"
+    }
+  ]
+}

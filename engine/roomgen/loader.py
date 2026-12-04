@@ -1,13 +1,22 @@
-"""Load layouts, aesthetics and product slots from the data/ directory."""
+"""Load property layouts, aesthetics and the product catalog from the data/ directory."""
 from __future__ import annotations
 
 import json
+from dataclasses import dataclass
 from functools import lru_cache
 from pathlib import Path
 
-from .models import Aesthetic, Layout, ProductSlot
+from .models import Aesthetic, CatalogItem, Property
 
 DATA = Path(__file__).parent / "data"
+
+
+@dataclass(frozen=True)
+class Catalog:
+    furniture: dict[str, CatalogItem]
+    bed_kit: list[CatalogItem]
+    room_kits: dict[str, list[CatalogItem]]
+    property_kit: list[CatalogItem]
 
 
 def _load_dir(sub: str, model):
@@ -19,8 +28,8 @@ def _load_dir(sub: str, model):
 
 
 @lru_cache
-def layouts() -> dict[str, Layout]:
-    return _load_dir("layouts", Layout)
+def properties() -> dict[str, Property]:
+    return _load_dir("properties", Property)
 
 
 @lru_cache
@@ -29,15 +38,22 @@ def aesthetics() -> dict[str, Aesthetic]:
 
 
 @lru_cache
-def product_slots() -> list[ProductSlot]:
-    return [ProductSlot.model_validate(s) for s in json.loads((DATA / "product_slots.json").read_text())]
+def catalog() -> Catalog:
+    raw = json.loads((DATA / "catalog.json").read_text())
+    v = CatalogItem.model_validate
+    return Catalog(
+        furniture={k: v(i) for k, i in raw["furniture"].items()},
+        bed_kit=[v(i) for i in raw["bed_kit"]],
+        room_kits={k: [v(i) for i in items] for k, items in raw["room_kits"].items()},
+        property_kit=[v(i) for i in raw["property_kit"]],
+    )
 
 
-def get_layout(layout_id: str) -> Layout:
+def get_property(prop_id: str) -> Property:
     try:
-        return layouts()[layout_id]
+        return properties()[prop_id]
     except KeyError:
-        raise SystemExit(f"Unknown layout {layout_id!r}. Options: {', '.join(layouts())}")
+        raise SystemExit(f"Unknown property {prop_id!r}. Options: {', '.join(properties())}")
 
 
 def get_aesthetic(aesthetic_id: str) -> Aesthetic:

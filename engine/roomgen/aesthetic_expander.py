@@ -1,6 +1,6 @@
 """Turn a plain-text style brief into a full Aesthetic profile using Claude.
 
-    python -m roomgen aesthetic new "70s surf shack: terracotta, sage, sun-faded denim"
+    python -m roomgen aesthetic new "lakeside Scandinavian with navy and birch"
 
 The output is validated against the Aesthetic schema, so it plugs straight into the
 generator. Auth: `ant auth login` or ANTHROPIC_API_KEY.
@@ -14,18 +14,20 @@ from .models import Aesthetic
 
 MODEL = "claude-opus-5-5"
 
-SYSTEM = """You are the lead designer at a dorm-room design studio. Turn a short style brief into a complete, \
-production-ready aesthetic profile that an image model and a product-sourcing pipeline will use.
+SYSTEM = """You are the lead designer at a short-term rental (Airbnb/VRBO) design studio. Turn a short style brief \
+into a complete, production-ready aesthetic profile that an image model and a product-sourcing pipeline will use \
+to furnish whole vacation rentals.
 
 Rules:
-- Every option must work in a real US dorm: students keep the school-provided Twin XL bed, desk, dresser and \
-wardrobe; no nails, no paint (unless removable), no hardwired or halogen lighting, no candles with flame. \
-Headboards, focal walls and lighting must be removable/plug-in.
-- Each *_options list holds clearly distinct choices (different color or pattern emphasis), so variants look \
+- Every option must survive short-term rental use: performance fabrics or leather on upholstery, solid frames, \
+washable textiles, nothing fragile or precious, and it must be easy for cleaners to reset between guests.
+- Each *_options list holds clearly distinct choices (different color or material emphasis), so variants look \
 different from each other.
 - Options must be specific enough to shop for (material, color, pattern, finish), and short (one line each).
+- `signature_options` are the single most photographable feature of the listing: the hero photo moment.
+- `guest_appeal` names the markets and guest types this look books best with.
 - Palette hex codes must be realistic and harmonious; include at least one base and one accent.
-- `photography` describes editorial render lighting and mood; `avoid` lists negative-prompt terms.
+- `photography` describes editorial listing-photo lighting and mood; `avoid` lists negative-prompt terms and clichés.
 - `id` is a short kebab-case slug.
 
 Match the depth and format of this reference profile:

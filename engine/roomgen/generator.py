@@ -1,14 +1,14 @@
 """Assemble designs and write them to disk.
 
 output/
-  catalog.json                      index of every generated design
-  bases/<layout>.<arr>.<cam>.png    neutral reference renders (optional)
+  catalog.json                          index of every generated design
+  bases/<property>.<arr>.<room>.<cam>.png   neutral reference renders (optional)
   designs/<design-id>/
-      design.json                   full Design record (choices, fit, prompts, list)
-      prompts.md                    prompts ready to paste into any image tool
-      floorplan.svg
-      shopping_list.csv
-      <camera>.png                  renders (when a renderer is used)
+      design.json                       full Design record (choices, fit, prompts, list)
+      prompts.md                        listing shot list: prompts ready to paste into any image tool
+      floorplan.svg                     room-by-room furniture plan
+      shopping_list.csv                 sorted by room and zone
+      <room>__<camera>.png              renders (when a renderer is used)
 """
 from __future__ import annotations
 
@@ -21,47 +21,51 @@ from .layout_fit import compute_fit
 from .models import Design
 
 
-def design_id(layout_id: str, arr_id: str, aesthetic_id: str, seed: int) -> str:
-    return f"{layout_id}--{arr_id}--{aesthetic_id}--{seed:03d}"
+def design_id(prop_id: str, arr_id: str, aesthetic_id: str, seed: int) -> str:
+    return f"{prop_id}--{arr_id}--{aesthetic_id}--{seed:03d}"
 
 
-def build(layout_id: str, aesthetic_id: str, seed: int, arrangement_id: str | None = None, tier: str = "mid") -> Design:
-    layout = loader.get_layout(layout_id)
-    arr = layout.arrangement(arrangement_id)
+def build(prop_id: str, aesthetic_id: str, seed: int, arrangement_id: str | None = None, tier: str = "mid") -> Design:
+    prop = loader.get_property(prop_id)
+    arr = prop.arrangement(arrangement_id)
     a = loader.get_aesthetic(aesthetic_id)
-    fit = compute_fit(layout, arr)
-    v = variations.choose(layout, arr.id, a, seed)
-    prompts = prompt_builder.build_prompts(layout, arr, a, v, fit)
-    items, total = shopping.build_list(layout, a, v, fit, loader.product_slots(), tier=tier)
+    fit = compute_fit(arr)
+    v = variations.choose(prop, arr, a, seed)
+    items, total = shopping.build_list(arr, a, v, fit, loader.catalog(), tier=tier)
     return Design(
-        id=design_id(layout.id, arr.id, a.id, seed),
+        id=design_id(prop.id, arr.id, a.id, seed),
         name=f"{a.name} · {v.accent} No. {seed:02d}",
-        layout_id=layout.id, arrangement_id=arr.id, aesthetic_id=a.id, tier=tier,
-        choices=v, fit=fit, prompts=prompts, negative_prompt=prompt_builder.negative_prompt(a),
-        shopping_list=items, estimated_total=total,
+        property_id=prop.id, arrangement_id=arr.id, aesthetic_id=a.id, tier=tier, sleeps=fit["sleeps"],
+        choices=v, fit=fit, prompts=prompt_builder.build_prompts(prop, arr, a, v),
+        negative_prompt=prompt_builder.negative_prompt(a), shopping_list=items, estimated_total=total,
     )
 
 
+def _file(shot: str) -> str:
+    return shot.replace(":", "__") + ".png"
+
+
 def write(design: Design, out: Path, renderer: renderers.Renderer | None = None, use_base: bool = False,
-          cameras: list[str] | None = None) -> Path:
-    layout = loader.get_layout(design.layout_id)
-    arr = layout.arrangement(design.arrangement_id)
+          shots: list[str] | None = None) -> Path:
+    """shots: limit renders to these shot keys ("living:wide") or room ids ("living")."""
+    prop = loader.get_property(design.property_id)
+    arr = prop.arrangement(design.arrangement_id)
     a = loader.get_aesthetic(design.aesthetic_id)
     d = out / "designs" / design.id
     d.mkdir(parents=True, exist_ok=True)
-
-    (d / "floorplan.svg").write_text(floorplan.render_svg(layout, arr, a))
+    (d / "floorplan.svg").write_text(floorplan.render_svg(prop, arr, a))
 
     if renderer and renderer.name != "none":
-        for cam, prompt in design.prompts.items():
-            if cameras and cam not in cameras:
+        for shot, prompt in design.prompts.items():
+            if shots and shot not in shots and shot.split(":")[0] not in shots:
                 continue
-            ref = out / "bases" / f"{layout.id}.{arr.id}.{cam}.png" if use_base else None
-            path = renderer.render(prompt, design.negative_prompt, d / f"{cam}.png", ref)
+            ref = out / "bases" / f"{prop.id}.{arr.id}.{shot.replace(':', '.')}.png" if use_base else None
+            path = renderer.render(prompt, design.negative_prompt, d / _file(shot), ref)
             if path:
-                design.renders[cam] = path.name
-    else:  # keep renders produced by an earlier run
-        design.renders = {p.stem: p.name for p in d.glob("*.png")}
+                design.renders[shot] = path.name
+    # keep renders from earlier runs
+    for p in d.glob("*__*.png"):
+        design.renders.setdefault(p.stem.replace("__", ":"), p.name)
 
     (d / "design.json").write_text(design.model_dump_json(indent=2))
     _write_prompts_md(design, d / "prompts.md")
@@ -70,47 +74,50 @@ def write(design: Design, out: Path, renderer: renderers.Renderer | None = None,
     return d
 
 
-def render_bases(layout_id: str, arrangement_id: str | None, out: Path, renderer: renderers.Renderer,
-                 cameras: list[str] | None = None) -> list[Path]:
-    layout = loader.get_layout(layout_id)
-    arr = layout.arrangement(arrangement_id)
+def render_bases(prop_id: str, arrangement_id: str | None, out: Path, renderer: renderers.Renderer,
+                 shots: list[str] | None = None) -> list[Path]:
+    prop = loader.get_property(prop_id)
+    arr = prop.arrangement(arrangement_id)
     (out / "bases").mkdir(parents=True, exist_ok=True)
     paths = []
-    for cam in prompt_builder.cameras_for(arr, layout):
-        if cameras and cam.id not in cameras:
-            continue
-        p = out / "bases" / f"{layout.id}.{arr.id}.{cam.id}.png"
-        prompt = prompt_builder.build_base_prompt(layout, arr, cam)
-        (p.with_suffix(".txt")).write_text(prompt)
-        if renderer.name != "none":
-            renderer.render(prompt, "people, text, decor, clutter", p)
-        paths.append(p)
+    for room in arr.rooms:
+        for cam in prompt_builder.cameras_for(room):
+            shot = f"{room.id}:{cam.id}"
+            if shots and shot not in shots and room.id not in shots:
+                continue
+            p = out / "bases" / f"{prop.id}.{arr.id}.{room.id}.{cam.id}.png"
+            prompt = prompt_builder.build_base_prompt(prop, room, cam)
+            p.with_suffix(".txt").write_text(prompt)
+            if renderer.name != "none":
+                renderer.render(prompt, "people, text, decor, clutter", p)
+            paths.append(p)
     return paths
 
 
 def _write_prompts_md(design: Design, path: Path):
-    lines = [f"# {design.name}", "", f"`{design.id}`", "",
-             f"Negative prompt: `{design.negative_prompt}`", ""]
-    for cam, p in design.prompts.items():
-        lines += [f"## {cam}", "", p, ""]
+    lines = [f"# {design.name}", "", f"`{design.id}` · sleeps {design.sleeps}", "",
+             f"Negative prompt: `{design.negative_prompt}`", "",
+             f"Hero listing shot: `{prompt_builder.HERO}`", ""]
+    for shot, p in design.prompts.items():
+        lines += [f"## {shot}", "", p, ""]
     path.write_text("\n".join(lines))
 
 
 def _write_csv(design: Design, path: Path):
     with path.open("w", newline="") as fh:
         w = csv.writer(fh)
-        w.writerow(["zone", "item", "occupant", "qty", "spec", "style_direction", "search_query",
-                    "price_low", "price_high", "primary_link", "product_url", "dorm_rules"])
+        w.writerow(["room", "zone", "item", "qty", "spec", "style_direction", "search_query",
+                    "unit_price_low", "unit_price_high", "primary_link", "product_url", "notes"])
         for i in design.shopping_list:
-            w.writerow([i.zone, i.name, i.occupant or "shared", i.qty, i.spec, i.style_direction, i.search_query,
+            w.writerow([i.room, i.zone, i.name, i.qty, i.spec, i.style_direction, i.search_query,
                         i.price_range[0], i.price_range[1], next(iter(i.links.values()), ""), i.product_url or "",
-                        " | ".join(i.dorm_rules)])
+                        " | ".join(i.rules)])
 
 
 def _update_catalog(design: Design, out: Path):
     cat_path = out / "catalog.json"
     cat = json.loads(cat_path.read_text()) if cat_path.exists() else {}
-    cat[design.id] = {"name": design.name, "layout": design.layout_id, "arrangement": design.arrangement_id,
-                      "aesthetic": design.aesthetic_id, "tier": design.tier, "total": design.estimated_total,
-                      "renders": design.renders}
+    cat[design.id] = {"name": design.name, "property": design.property_id, "arrangement": design.arrangement_id,
+                      "aesthetic": design.aesthetic_id, "tier": design.tier, "sleeps": design.sleeps,
+                      "total": design.estimated_total, "renders": design.renders}
     cat_path.write_text(json.dumps(dict(sorted(cat.items())), indent=2))

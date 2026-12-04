@@ -1,0 +1,134 @@
+{
+  "id": "mountain-modern",
+  "name": "Mountain Modern",
+  "tagline": "Cozy, rugged and refined.",
+  "description": "Refined lodge comfort without the kitsch: warm woods, black iron, leather and wool, deep forest and charcoal tones, and lots of texture by the fire.",
+  "guest_appeal": "Ski, mountain and cabin markets; families and friend groups. The cozy-by-the-fire photo drives winter bookings.",
+  "palette": [
+    {
+      "name": "Warm White",
+      "hex": "#F1ECE4",
+      "role": "base"
+    },
+    {
+      "name": "Stone Gray",
+      "hex": "#9D9890",
+      "role": "secondary"
+    },
+    {
+      "name": "Forest",
+      "hex": "#3B4A3F",
+      "role": "accent"
+    },
+    {
+      "name": "Cognac",
+      "hex": "#9A5B34",
+      "role": "accent"
+    },
+    {
+      "name": "Charred Oak",
+      "hex": "#4A3A2E",
+      "role": "wood"
+    },
+    {
+      "name": "Black Iron",
+      "hex": "#222222",
+      "role": "metal"
+    }
+  ],
+  "materials": [
+    "reclaimed oak",
+    "black iron",
+    "leather",
+    "wool",
+    "stone"
+  ],
+  "textiles": [
+    "wool plaid",
+    "sheepskin-look throws",
+    "waxed canvas",
+    "chunky knit"
+  ],
+  "patterns": [
+    "buffalo check",
+    "herringbone",
+    "plaid"
+  ],
+  "sofa_options": [
+    "cognac leather sofa with clean track arms",
+    "charcoal performance-wool sofa",
+    "deep oatmeal performance sofa with sheepskin throws"
+  ],
+  "bed_options": [
+    "solid reclaimed oak bed",
+    "black iron canopy bed",
+    "upholstered charcoal wool headboard bed"
+  ],
+  "bedding_options": [
+    "cream wool blanket over white sheets with a buffalo-check throw",
+    "forest green quilt with herringbone shams",
+    "charcoal linen duvet with a sheepskin-look throw"
+  ],
+  "focal_wall_options": [
+    "reclaimed wood accent wall",
+    "deep forest green paint",
+    "stacked stone-look feature wall"
+  ],
+  "rug_options": [
+    "vintage wool rug in rust and charcoal",
+    "natural cowhide rug",
+    "chunky wool herringbone rug"
+  ],
+  "lighting_options": [
+    "black iron and wood beam chandelier",
+    "modern black iron cage pendant",
+    "leather and brass floor lamp"
+  ],
+  "art_options": [
+    "moody mountain landscape oil prints",
+    "black and white alpine photography",
+    "vintage ski posters in black frames"
+  ],
+  "signature_options": [
+    "oversized window seat with sheepskins and books",
+    "styled stove corner with log holder and wool throws",
+    "black iron canopy bed shot against the forest window"
+  ],
+  "outdoor_options": [
+    "Adirondack chairs around a stone fire pit",
+    "teak furniture with forest green cushions",
+    "hot tub with robes and lanterns"
+  ],
+  "accent_decor": [
+    "stacked firewood basket",
+    "wool throws",
+    "lanterns",
+    "coffee table books on mountains"
+  ],
+  "photography": "bright editorial interior photography for a luxury vacation rental listing, warm lamplight with soft snowy daylight, realistic materials and textures, styled and inviting, shot for a design magazine",
+  "avoid": [
+    "people",
+    "text",
+    "watermark",
+    "logo",
+    "distorted furniture",
+    "cluttered",
+    "fisheye distortion",
+    "cartoon",
+    "CGI look",
+    "oversaturated",
+    "dorm",
+    "cheap furniture",
+    "antlers",
+    "bear decor",
+    "rustic signs",
+    "neon"
+  ],
+  "shopping_keywords": [
+    "mountain modern",
+    "leather",
+    "wool",
+    "black iron",
+    "oak"
+  ]
+}

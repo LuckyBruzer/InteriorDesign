@@ -1,0 +1,131 @@
+{
+  "id": "mid-century",
+  "name": "Mid-Century Modern",
+  "tagline": "Retro lines, warm walnut, bold color.",
+  "description": "Classic mid-century modern: walnut and teak, tapered legs, mustard, teal and burnt orange accents, globe lights and graphic art, with a playful retro wink.",
+  "guest_appeal": "Palm Springs, city and lake markets; design lovers and groups. Strong, recognizable style that stands out in search results.",
+  "palette": [
+    {
+      "name": "Warm White",
+      "hex": "#F5F1EA",
+      "role": "base"
+    },
+    {
+      "name": "Mustard",
+      "hex": "#D4A02C",
+      "role": "accent"
+    },
+    {
+      "name": "Teal",
+      "hex": "#2F7C7A",
+      "role": "accent"
+    },
+    {
+      "name": "Burnt Orange",
+      "hex": "#C8602F",
+      "role": "accent"
+    },
+    {
+      "name": "Walnut",
+      "hex": "#5E3E28",
+      "role": "wood"
+    },
+    {
+      "name": "Brass",
+      "hex": "#B8913F",
+      "role": "metal"
+    }
+  ],
+  "materials": [
+    "walnut",
+    "teak",
+    "brass",
+    "molded plywood",
+    "leather"
+  ],
+  "textiles": [
+    "tweed",
+    "velvet",
+    "boucl\u00e9"
+  ],
+  "patterns": [
+    "atomic starburst",
+    "geometric",
+    "color-block"
+  ],
+  "sofa_options": [
+    "teal tufted performance-tweed sofa on tapered walnut legs",
+    "mustard velvet sofa with a low profile",
+    "cognac leather track-arm sofa"
+  ],
+  "bed_options": [
+    "walnut bed with a slatted headboard",
+    "upholstered teal channel headboard bed",
+    "low teak platform bed with floating nightstands"
+  ],
+  "bedding_options": [
+    "white duvet with a mustard throw and geometric pillows",
+    "teal quilt with burnt-orange shams",
+    "gray duvet with a color-block blanket"
+  ],
+  "focal_wall_options": [
+    "walnut slat paneling",
+    "geometric retro wallpaper",
+    "mustard painted feature wall"
+  ],
+  "rug_options": [
+    "geometric wool rug in teal and mustard",
+    "cream shag rug",
+    "burnt-orange and cream abstract rug"
+  ],
+  "lighting_options": [
+    "brass Sputnik chandelier",
+    "globe pendant cluster",
+    "arc floor lamp"
+  ],
+  "art_options": [
+    "bold abstract geometric prints",
+    "vintage travel posters",
+    "sunburst mirror gallery"
+  ],
+  "signature_options": [
+    "retro bar cart with record player and vinyl wall",
+    "egg chair in a sunny corner",
+    "sunburst mirror over a walnut credenza"
+  ],
+  "outdoor_options": [
+    "retro wire lounge chairs and a citrus-colored umbrella",
+    "Palm Springs breeze-block lounge corner",
+    "colorful outdoor rug with sling chairs"
+  ],
+  "accent_decor": [
+    "record player",
+    "ceramic table lamps",
+    "retro bar tools",
+    "snake plant"
+  ],
+  "photography": "bright editorial interior photography for a luxury vacation rental listing, soft diffused natural daylight, realistic materials and textures, styled and inviting, shot for a design magazine",
+  "avoid": [
+    "people",
+    "text",
+    "watermark",
+    "logo",
+    "distorted furniture",
+    "cluttered",
+    "fisheye distortion",
+    "cartoon",
+    "CGI look",
+    "oversaturated",
+    "dorm",
+    "cheap furniture",
+    "grunge",
+    "rustic farmhouse"
+  ],
+  "shopping_keywords": [
+    "mid century modern",
+    "walnut",
+    "tapered legs",
+    "retro",
+    "brass"
+  ]
+}
